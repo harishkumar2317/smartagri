@@ -39,7 +39,8 @@ def test_preprocess_image_shape_and_range():
     arr = preprocess_image(make_leaf_image())
     assert arr.shape == (1, 224, 224, 3)
     assert arr.dtype == np.float32
-    assert arr.min() >= -1.0 and arr.max() <= 1.0
+    # Raw [0, 255] pixels: the exported model contains MobileNetV2 preprocessing.
+    assert arr.min() >= 0.0 and arr.max() <= 255.0
 
 
 def test_summarize_predictions_top3_and_uncertainty():

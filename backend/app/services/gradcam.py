@@ -41,8 +41,8 @@ def make_gradcam_heatmap(
     """Compute a normalized Grad-CAM heatmap.
 
     Args:
-        img_array: batch already preprocessed exactly like the model input
-            (MobileNetV2 scaling to ``[-1, 1]``), shape ``(1, H, W, 3)``.
+        img_array: raw batch of images in ``[0, 255]``, shape ``(1, H, W, 3)``.
+            The model's own preprocessing is applied where needed.
         model: the trained classifier.
         class_index: class to explain.
         conv_layer_name: optional conv layer name; auto-detected otherwise.
@@ -79,9 +79,12 @@ def make_gradcam_heatmap(
             conv_outputs, predictions = grad_model(img_array, training=False)
             loss = predictions[:, class_index]
     else:
+        # The backbone expects MobileNetV2-preprocessed input, while the outer
+        # model receives raw [0, 255] pixels (its preprocessing is inside).
+        backbone_input = keras.applications.mobilenet_v2.preprocess_input(np.asarray(img_array, dtype=np.float32))
         feature_model = keras.Model(backbone.input, [conv_layer.output, backbone.output])
         with tf.GradientTape() as tape:
-            conv_outputs, logits = feature_model(img_array, training=False)
+            conv_outputs, logits = feature_model(backbone_input, training=False)
             seen = False
             for layer in model.layers:
                 if layer is backbone:

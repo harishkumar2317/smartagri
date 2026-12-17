@@ -23,10 +23,13 @@ IMG_SIZE = 224
 
 
 def preprocess_image(image: Image.Image) -> np.ndarray:
-    """Resize to 224x224 and apply MobileNetV2 preprocessing. Shape (1, 224, 224, 3)."""
+    """Resize to 224x224 and return raw [0, 255] float32. Shape (1, 224, 224, 3).
+
+    The exported model already contains MobileNetV2's preprocessing layers, so
+    scaling here would apply preprocessing twice and destroy the prediction.
+    """
     rgb = image.convert("RGB").resize((IMG_SIZE, IMG_SIZE))
     arr = np.asarray(rgb, dtype=np.float32)
-    arr = keras.applications.mobilenet_v2.preprocess_input(arr)
     return np.expand_dims(arr, axis=0)
 
 

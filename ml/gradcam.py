@@ -78,9 +78,10 @@ def make_gradcam_heatmap(
             conv_outputs, predictions = grad_model(img_array, training=False)
             loss = predictions[:, class_index]
     else:
+        backbone_input = keras.applications.mobilenet_v2.preprocess_input(np.asarray(img_array, dtype=np.float32))
         feature_model = keras.Model(backbone.input, [conv_layer.output, backbone.output])
         with tf.GradientTape() as tape:
-            conv_outputs, logits = feature_model(img_array, training=False)
+            conv_outputs, logits = feature_model(backbone_input, training=False)
             seen = False
             for layer in model.layers:
                 if layer is backbone:
@@ -128,7 +129,7 @@ def main() -> None:
     model = keras.models.load_model(args.model)
     class_names = json.loads((args.model.parent / "class_names.json").read_text())
     img = Image.open(args.image).convert("RGB").resize((IMG_SIZE, IMG_SIZE))
-    arr = keras.applications.mobilenet_v2.preprocess_input(np.array(img, dtype=np.float32))[None, ...]
+    arr = np.array(img, dtype=np.float32)[None, ...]
     probs = model.predict(arr, verbose=0)[0]
     idx = int(np.argmax(probs))
     heatmap = make_gradcam_heatmap(arr, model, idx)
