@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+﻿import { useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { predictImage } from "../api/client";
 import CameraCapture from "../components/CameraCapture";
@@ -92,7 +92,7 @@ export default function Detect() {
             onDragLeave={() => setDragging(false)}
             onDrop={onDrop}
             className={`flex flex-col items-center justify-center rounded-2xl border-2 border-dashed px-6 py-10 text-center transition ${
-              dragging ? "border-leaf-500 bg-leaf-50" : "border-leaf-200 bg-leaf-50/50"
+              dragging ? "border-brand-500 bg-brand-50" : "border-brand-200 bg-brand-50/50"
             }`}
           >
             {preview ? (
@@ -114,10 +114,10 @@ export default function Detect() {
               </div>
             ) : (
               <>
-                <span className="mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-leaf-100 text-leaf-700">
+                <span className="mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-brand-100 text-brand-700">
                   <UploadIcon className="h-7 w-7" />
                 </span>
-                <p className="text-lg font-semibold text-leaf-900">{t("detect.dropTitle")}</p>
+                <p className="text-lg font-semibold text-brand-900">{t("detect.dropTitle")}</p>
                 <p className="mt-1 text-sm text-slate-500">{t("detect.dropHint")}</p>
                 <div className="mt-5 flex flex-wrap justify-center gap-2">
                   <button type="button" className="btn-primary" onClick={() => inputRef.current?.click()}>
@@ -175,13 +175,13 @@ export default function Detect() {
         </form>
 
         <aside className="card">
-          <h2 className="flex items-center gap-2 text-lg font-bold text-leaf-900">
-            <CheckIcon className="h-5 w-5 text-leaf-600" /> {t("detect.tipsTitle")}
+          <h2 className="flex items-center gap-2 text-lg font-bold text-brand-900">
+            <CheckIcon className="h-5 w-5 text-brand-600" /> {t("detect.tipsTitle")}
           </h2>
           <ul className="mt-4 space-y-3 text-sm text-slate-600">
             {["detect.tip1", "detect.tip2", "detect.tip3"].map((key) => (
               <li key={key} className="flex gap-2">
-                <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-leaf-500" aria-hidden="true" />
+                <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-500" aria-hidden="true" />
                 {t(key)}
               </li>
             ))}

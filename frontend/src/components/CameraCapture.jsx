@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+﻿import { useEffect, useRef, useState } from "react";
 import { useI18n } from "../i18n";
 import { CameraIcon, XIcon } from "./Icons";
 
@@ -69,10 +69,10 @@ export default function CameraCapture({ onCapture, onClose }) {
     >
       <div className="w-full max-w-lg rounded-2xl bg-white p-4 shadow-xl">
         <div className="mb-3 flex items-center justify-between">
-          <h2 className="flex items-center gap-2 text-lg font-semibold text-leaf-900">
+          <h2 className="flex items-center gap-2 text-lg font-semibold text-brand-900">
             <CameraIcon /> {t("detect.cameraTitle")}
           </h2>
-          <button type="button" onClick={onClose} className="rounded-lg p-2 hover:bg-leaf-50" aria-label={t("common.close")}>
+          <button type="button" onClick={onClose} className="rounded-lg p-2 hover:bg-brand-50" aria-label={t("common.close")}>
             <XIcon />
           </button>
         </div>

@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Accessible confidence bar with an optional decision-threshold marker.
  *
  * @param {object} props
@@ -16,11 +16,11 @@ export default function ConfidenceBar({ value = 0, threshold, label, showPercent
       {(label || showPercent) && (
         <div className="mb-1 flex items-center justify-between gap-2 text-sm">
           <span className="text-slate-600">{label}</span>
-          <span className={`font-semibold ${low ? "text-amber-700" : "text-leaf-800"}`}>{pct}%</span>
+          <span className={`font-semibold ${low ? "text-amber-700" : "text-brand-800"}`}>{pct}%</span>
         </div>
       )}
       <div
-        className="relative h-2.5 w-full overflow-hidden rounded-full bg-leaf-100"
+        className="relative h-2.5 w-full overflow-hidden rounded-full bg-brand-100"
         role="progressbar"
         aria-valuemin={0}
         aria-valuemax={100}
@@ -28,7 +28,7 @@ export default function ConfidenceBar({ value = 0, threshold, label, showPercent
         aria-label={label || "Confidence"}
       >
         <div
-          className={`h-full rounded-full transition-all ${low ? "bg-amber-500" : "bg-leaf-600"}`}
+          className={`h-full rounded-full transition-all ${low ? "bg-amber-500" : "bg-brand-600"}`}
           style={{ width: `${pct}%` }}
         />
         {threshold !== undefined && (

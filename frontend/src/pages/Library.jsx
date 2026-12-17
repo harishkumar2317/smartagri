@@ -11,7 +11,7 @@ const TYPES = ["fungal", "bacterial", "viral", "pest", "healthy"];
 function DetailBlock({ title, children }) {
   return (
     <div>
-      <h5 className="text-xs font-bold uppercase tracking-wide text-leaf-800">{title}</h5>
+      <h5 className="text-xs font-bold uppercase tracking-wide text-brand-800">{title}</h5>
       <div className="mt-1 text-sm text-slate-600">{children}</div>
     </div>
   );
@@ -39,23 +39,23 @@ function DiseaseCard({ entry, t }) {
             <img
               src={mediaUrl(entry.image_urls[0])}
               alt={`${entry.crop} ${entry.disease} reference`}
-              className="h-16 w-16 shrink-0 rounded-xl border border-leaf-100 object-cover"
+              className="h-16 w-16 shrink-0 rounded-xl border border-brand-100 object-cover"
               loading="lazy"
             />
           )}
           <div>
-            <h3 className="text-lg font-bold text-leaf-900">
+            <h3 className="text-lg font-bold text-brand-900">
               {entry.crop} · {entry.disease}
             </h3>
             <p className="text-sm italic text-slate-500">{entry.pathogen}</p>
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
-          <span className="badge bg-leaf-100 text-leaf-800">{t(`diseaseTypes.${entry.type}`, entry.type)}</span>
+          <span className="badge bg-brand-100 text-brand-800">{t(`diseaseTypes.${entry.type}`, entry.type)}</span>
           <SeverityBadge level={entry.severity?.level} label={t(`severity.${entry.severity?.level}`, entry.severity?.level)} />
           <span className="badge bg-earth-100 text-earth-800">{entry.category}</span>
           <span
-            className={`badge ${entry.model_supported ? "bg-leaf-700 text-white" : "bg-slate-100 text-slate-600"}`}
+            className={`badge ${entry.model_supported ? "bg-brand-700 text-white" : "bg-slate-100 text-slate-600"}`}
           >
             {entry.model_supported ? t("library.modelSupported") : t("library.referenceOnly")}
           </span>
@@ -73,7 +73,7 @@ function DiseaseCard({ entry, t }) {
 
       <button
         type="button"
-        className="mt-4 text-sm font-semibold text-leaf-700 underline-offset-2 hover:underline"
+        className="mt-4 text-sm font-semibold text-brand-700 underline-offset-2 hover:underline"
         aria-expanded={open}
         onClick={() => setOpen((value) => !value)}
       >
@@ -81,10 +81,10 @@ function DiseaseCard({ entry, t }) {
       </button>
 
       {open && (
-        <div className="mt-4 border-t border-leaf-100 pt-4">
+        <div className="mt-4 border-t border-brand-100 pt-4">
           {entry.image_urls?.length > 0 ? (
             <div className="mb-4">
-              <h5 className="text-xs font-bold uppercase tracking-wide text-leaf-800">
+              <h5 className="text-xs font-bold uppercase tracking-wide text-brand-800">
                 {t("library.referenceImages")}
               </h5>
               <div className="mt-2 flex flex-wrap gap-2">
@@ -93,7 +93,7 @@ function DiseaseCard({ entry, t }) {
                     key={url}
                     src={mediaUrl(url)}
                     alt={`${entry.disease} symptoms on ${entry.crop} (reference ${index + 1})`}
-                    className="h-24 w-24 rounded-lg border border-leaf-100 object-cover"
+                    className="h-24 w-24 rounded-lg border border-brand-100 object-cover"
                     loading="lazy"
                   />
                 ))}
@@ -189,7 +189,7 @@ export default function Library() {
             <button
               type="button"
               onClick={() => setQuery("")}
-              className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full p-1.5 text-slate-400 hover:bg-leaf-50 hover:text-leaf-700"
+              className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full p-1.5 text-slate-400 hover:bg-brand-50 hover:text-brand-700"
               aria-label={t("common.clear")}
             >
               <XIcon className="h-4 w-4" />
@@ -231,7 +231,7 @@ export default function Library() {
                   onClick={() => setType(value)}
                   aria-pressed={type === value}
                   className={`rounded-full px-3 py-1.5 text-xs font-semibold transition ${
-                    type === value ? "bg-leaf-700 text-white" : "bg-leaf-50 text-leaf-800 hover:bg-leaf-100"
+                    type === value ? "bg-brand-700 text-white" : "bg-brand-50 text-brand-800 hover:bg-brand-100"
                   }`}
                 >
                   {label}

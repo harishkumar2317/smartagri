@@ -1,10 +1,14 @@
-/** Small inline SVG icon set (no icon library needed). */
+﻿/** Small inline SVG icon set (no icon library needed). */
 const base = { fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round", strokeLinejoin: "round" };
 
-export function LeafIcon({ className = "h-5 w-5" }) {
+export function PlantIcon({ className = "h-5 w-5" }) {
   return (
     <svg viewBox="0 0 24 24" className={className} aria-hidden="true" {...base}>
-      <path d="M20 4C10 4 4 9 4 16c0 2 .5 3.5 1.5 4.5C8 13 13 9 18 7c-4 3-7 7-8.5 13C17 21 20 14 20 4Z" />
+      <path d="M12 22V8" />
+      <path d="M12 14c-3 0-5-2-5-5 3 0 5 2 5 5Z" />
+      <path d="M12 11c3 0 5-2 5-5-3 0-5 2-5 5Z" />
+      <path d="M12 8c-2 0-3.5-1.5-3.5-3.5C10.5 4.5 12 6 12 8Z" />
+      <path d="M12 8c2 0 3.5-1.5 3.5-3.5C13.5 4.5 12 6 12 8Z" />
     </svg>
   );
 }

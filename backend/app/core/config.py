@@ -39,6 +39,7 @@ class Settings(BaseSettings):
 
     # HTTP
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000"
+    cors_origin_regex: str = ""
     rate_limit_per_minute: int = 30
     log_level: str = "INFO"
 

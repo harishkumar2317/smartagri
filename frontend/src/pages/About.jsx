@@ -1,5 +1,5 @@
-import { Link } from "react-router-dom";
-import { LeafIcon } from "../components/Icons";
+﻿import { Link } from "react-router-dom";
+import { PlantIcon } from "../components/Icons";
 import { useI18n } from "../i18n";
 
 const SECTIONS = [
@@ -16,8 +16,8 @@ export default function About() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-10">
       <header className="mb-8">
-        <span className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-leaf-700 text-white">
-          <LeafIcon className="h-6 w-6" />
+        <span className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-700 text-white">
+          <PlantIcon className="h-6 w-6" />
         </span>
         <h1 className="section-title">{t("about.title")}</h1>
         <p className="mt-2 max-w-2xl text-slate-600">{t("about.intro")}</p>
@@ -26,7 +26,7 @@ export default function About() {
       <div className="grid gap-5 sm:grid-cols-2">
         {SECTIONS.map(([title, body]) => (
           <section key={title} className="card">
-            <h2 className="mb-2 font-bold text-leaf-900">{t(title)}</h2>
+            <h2 className="mb-2 font-bold text-brand-900">{t(title)}</h2>
             <p className="text-sm leading-relaxed text-slate-600">{t(body)}</p>
           </section>
         ))}

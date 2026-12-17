@@ -4,17 +4,18 @@ export default {
   theme: {
     extend: {
       colors: {
-        leaf: {
-          50: "#f1f8f1",
-          100: "#ddeedd",
-          200: "#bcdcbc",
-          300: "#8fc390",
-          400: "#5da35f",
-          500: "#3d8741",
-          600: "#2c6b32",
-          700: "#25562a",
-          800: "#204524",
-          900: "#1b3920",
+        // Warm "harvest" palette: saffron / terracotta instead of green.
+        brand: {
+          50: "#fdf8f1",
+          100: "#f9ecd8",
+          200: "#f2d6ae",
+          300: "#e8b97c",
+          400: "#dc9749",
+          500: "#cf7c28",
+          600: "#b7611d",
+          700: "#964a1a",
+          800: "#7a3d1b",
+          900: "#65331a",
         },
         earth: {
           50: "#faf7f2",
@@ -41,7 +42,7 @@ export default {
           "sans-serif",
         ],
       },
-      boxShadow: { card: "0 1px 3px rgba(20, 45, 24, 0.08), 0 8px 24px -12px rgba(20, 45, 24, 0.25)" },
+      boxShadow: { card: "0 1px 3px rgba(45, 30, 20, 0.08), 0 8px 24px -12px rgba(45, 30, 20, 0.25)" },
     },
   },
   plugins: [],

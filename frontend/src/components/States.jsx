@@ -29,11 +29,11 @@ export function ErrorState({ message, onRetry, retryLabel = "Retry" }) {
 /** Empty-state panel. */
 export function EmptyState({ title, hint, action }) {
   return (
-    <div className="flex flex-col items-center gap-2 rounded-2xl border border-dashed border-leaf-200 bg-white p-12 text-center">
-      <span className="mb-1 flex h-12 w-12 items-center justify-center rounded-full bg-leaf-100 text-leaf-700">
+    <div className="flex flex-col items-center gap-2 rounded-2xl border border-dashed border-brand-200 bg-white p-12 text-center">
+      <span className="mb-1 flex h-12 w-12 items-center justify-center rounded-full bg-brand-100 text-brand-700">
         <InfoIcon className="h-6 w-6" />
       </span>
-      <h3 className="text-lg font-semibold text-leaf-900">{title}</h3>
+      <h3 className="text-lg font-semibold text-brand-900">{title}</h3>
       {hint && <p className="max-w-md text-sm text-slate-500">{hint}</p>}
       {action}
     </div>

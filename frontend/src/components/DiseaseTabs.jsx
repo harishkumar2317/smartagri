@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 
 const TABS = ["symptoms", "causes", "prevention", "treatment"];
 
@@ -21,7 +21,7 @@ export default function DiseaseTabs({ entry, t }) {
 
   return (
     <div>
-      <div role="tablist" aria-label={t("result.diagnosis")} className="flex flex-wrap gap-1 border-b border-leaf-100">
+      <div role="tablist" aria-label={t("result.diagnosis")} className="flex flex-wrap gap-1 border-b border-brand-100">
         {TABS.map((tab) => (
           <button
             key={tab}
@@ -33,8 +33,8 @@ export default function DiseaseTabs({ entry, t }) {
             onClick={() => setActive(tab)}
             className={`rounded-t-lg px-4 py-2 text-sm font-medium transition ${
               active === tab
-                ? "border-b-2 border-leaf-600 text-leaf-800"
-                : "text-slate-500 hover:text-leaf-700"
+                ? "border-b-2 border-brand-600 text-brand-800"
+                : "text-slate-500 hover:text-brand-700"
             }`}
           >
             {t(`result.tabs.${tab}`)}
@@ -53,11 +53,11 @@ export default function DiseaseTabs({ entry, t }) {
           <div className="space-y-4 text-sm text-slate-700">
             <BulletList items={entry.causes} />
             <div>
-              <h4 className="font-semibold text-leaf-900">{t("result.favourable")}</h4>
+              <h4 className="font-semibold text-brand-900">{t("result.favourable")}</h4>
               <BulletList items={entry.favourable_conditions} />
             </div>
             <p>
-              <span className="font-semibold text-leaf-900">{t("result.spread")}: </span>
+              <span className="font-semibold text-brand-900">{t("result.spread")}: </span>
               {entry.spread}
             </p>
           </div>
@@ -74,15 +74,15 @@ export default function DiseaseTabs({ entry, t }) {
               ]
                 .filter(([, value]) => value)
                 .map(([key, value]) => (
-                  <div key={key} className="rounded-lg bg-leaf-50 p-3">
-                    <dt className="font-semibold text-leaf-900">{t(`result.${key}`)}</dt>
+                  <div key={key} className="rounded-lg bg-brand-50 p-3">
+                    <dt className="font-semibold text-brand-900">{t(`result.${key}`)}</dt>
                     <dd>{value}</dd>
                   </div>
                 ))}
             </dl>
             {practices.resistant_varieties?.length > 0 && (
               <p>
-                <span className="font-semibold text-leaf-900">{t("result.resistantVarieties")}: </span>
+                <span className="font-semibold text-brand-900">{t("result.resistantVarieties")}: </span>
                 {practices.resistant_varieties.join(", ")}
               </p>
             )}
@@ -95,8 +95,8 @@ export default function DiseaseTabs({ entry, t }) {
 
         {active === "treatment" && (
           <div className="grid gap-4 text-sm sm:grid-cols-2">
-            <section className="rounded-xl bg-leaf-50 p-4">
-              <h4 className="mb-2 font-semibold text-leaf-900">{t("result.organic")}</h4>
+            <section className="rounded-xl bg-brand-50 p-4">
+              <h4 className="mb-2 font-semibold text-brand-900">{t("result.organic")}</h4>
               <BulletList items={entry.organic_treatment} />
             </section>
             <section className="rounded-xl bg-amber-50 p-4">

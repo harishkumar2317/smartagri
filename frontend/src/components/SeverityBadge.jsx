@@ -1,5 +1,5 @@
-const STYLES = {
-  healthy: "bg-leaf-100 text-leaf-800",
+﻿const STYLES = {
+  healthy: "bg-brand-100 text-brand-800",
   low: "bg-emerald-100 text-emerald-800",
   moderate: "bg-amber-100 text-amber-800",
   high: "bg-orange-100 text-orange-800",

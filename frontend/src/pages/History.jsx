@@ -39,7 +39,7 @@ export default function History() {
       </header>
 
       {notice && (
-        <p role="status" className="mb-4 rounded-xl bg-leaf-50 px-4 py-3 text-sm text-leaf-900">
+        <p role="status" className="mb-4 rounded-xl bg-brand-50 px-4 py-3 text-sm text-brand-900">
           {notice}
         </p>
       )}
@@ -70,11 +70,11 @@ export default function History() {
                 <img
                   src={mediaUrl(item.thumbnail_url)}
                   alt={t("history.thumbnailAlt")}
-                  className="h-24 w-24 shrink-0 rounded-xl bg-leaf-50 object-cover"
+                  className="h-24 w-24 shrink-0 rounded-xl bg-brand-50 object-cover"
                 />
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
-                    <h2 className="font-bold text-leaf-900">
+                    <h2 className="font-bold text-brand-900">
                       {item.crop} · {item.disease}
                     </h2>
                     <SeverityBadge level={item.severity_level} label={t(`severity.${item.severity_level}`, item.severity_level)} />

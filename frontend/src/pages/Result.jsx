@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { mediaUrl } from "../api/client";
 import ConfidenceBar from "../components/ConfidenceBar";
 import DiseaseTabs from "../components/DiseaseTabs";
-import { AlertIcon, CheckIcon, DownloadIcon, InfoIcon, LeafIcon } from "../components/Icons";
+import { AlertIcon, CheckIcon, DownloadIcon, InfoIcon, PlantIcon } from "../components/Icons";
 import SeverityBadge from "../components/SeverityBadge";
 import { EmptyState } from "../components/States";
 import TopPredictions from "../components/TopPredictions";
@@ -28,12 +28,12 @@ function ActionSection({ title, items, numbered = false }) {
   if (!items?.length) return null;
   return (
     <section>
-      <h4 className="mb-2 text-sm font-bold uppercase tracking-wide text-leaf-800">{title}</h4>
+      <h4 className="mb-2 text-sm font-bold uppercase tracking-wide text-brand-800">{title}</h4>
       {numbered ? (
         <ol className="space-y-2">
           {items.map((item, index) => (
             <li key={item} className="flex gap-2 text-sm text-slate-700">
-              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-leaf-700 text-[11px] font-bold text-white">
+              <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-700 text-[11px] font-bold text-white">
                 {index + 1}
               </span>
               {item}
@@ -44,7 +44,7 @@ function ActionSection({ title, items, numbered = false }) {
         <ul className="space-y-1.5 text-sm text-slate-700">
           {items.map((item) => (
             <li key={item} className="flex gap-2">
-              <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-leaf-500" aria-hidden="true" />
+              <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-500" aria-hidden="true" />
               {item}
             </li>
           ))}
@@ -118,7 +118,7 @@ export default function Result() {
           className={`mb-6 flex items-start gap-3 rounded-2xl border p-4 ${
             prediction.uncertain
               ? "border-amber-200 bg-amber-50 text-amber-900"
-              : "border-leaf-200 bg-leaf-50 text-leaf-900"
+              : "border-brand-200 bg-brand-50 text-brand-900"
           }`}
         >
           {prediction.uncertain ? (
@@ -156,7 +156,7 @@ export default function Result() {
           <img
             src={originalSrc}
             alt={t("result.uploadedAlt")}
-            className="aspect-square w-full rounded-xl bg-leaf-50 object-contain"
+            className="aspect-square w-full rounded-xl bg-brand-50 object-contain"
           />
         </figure>
         <figure className="card">
@@ -168,7 +168,7 @@ export default function Result() {
               className="aspect-square w-full rounded-xl object-contain"
             />
           ) : (
-            <div className="flex aspect-square items-center justify-center rounded-xl bg-leaf-50 text-sm text-slate-400">
+            <div className="flex aspect-square items-center justify-center rounded-xl bg-brand-50 text-sm text-slate-400">
               {t("common.noData")}
             </div>
           )}
@@ -178,12 +178,12 @@ export default function Result() {
       <div className="mt-6 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
         <section className="card">
           <div className="flex flex-wrap items-center gap-3">
-            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-leaf-100 text-leaf-700">
-              <LeafIcon className="h-6 w-6" />
+            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-100 text-brand-700">
+              <PlantIcon className="h-6 w-6" />
             </span>
             <div>
               <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">{t("result.diagnosis")}</p>
-              <h2 className="text-xl font-bold text-leaf-900">
+              <h2 className="text-xl font-bold text-brand-900">
                 {prediction.crop} · {diseaseName}
               </h2>
             </div>
@@ -200,11 +200,11 @@ export default function Result() {
             <div>
               <div className="mb-1 flex justify-between text-sm">
                 <span className="text-slate-600">{t("result.affectedArea")}</span>
-                <span className="font-semibold text-leaf-800">
+                <span className="font-semibold text-brand-800">
                   {Math.round((severity.affected_area_ratio || 0) * 100)}%
                 </span>
               </div>
-              <div className="h-2.5 overflow-hidden rounded-full bg-leaf-100">
+              <div className="h-2.5 overflow-hidden rounded-full bg-brand-100">
                 <div
                   className="h-full rounded-full bg-earth-500"
                   style={{ width: `${Math.round((severity.affected_area_ratio || 0) * 100)}%` }}
@@ -224,8 +224,8 @@ export default function Result() {
         </section>
 
         <section className="card">
-          <h3 className="mb-3 text-lg font-bold text-leaf-900">{t("result.recommendations")}</h3>
-          <p className="mb-4 rounded-xl bg-leaf-50 p-3 text-sm font-medium text-leaf-900">{recommendations.summary}</p>
+          <h3 className="mb-3 text-lg font-bold text-brand-900">{t("result.recommendations")}</h3>
+          <p className="mb-4 rounded-xl bg-brand-50 p-3 text-sm font-medium text-brand-900">{recommendations.summary}</p>
           <div className="space-y-5">
             <ActionSection title={t("result.immediate")} items={recommendations.immediate_actions} numbered />
             <ActionSection title={t("result.preventive")} items={recommendations.preventive_measures} />
@@ -238,7 +238,7 @@ export default function Result() {
       {info && (
         <section className="card mt-6">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-lg font-bold text-leaf-900">{t("result.diagnosis")}</h3>
+            <h3 className="text-lg font-bold text-brand-900">{t("result.diagnosis")}</h3>
             <p className="text-sm text-slate-500">
               <span className="font-semibold">{t("result.pathogen")}:</span> <span className="italic">{info.pathogen}</span>
             </p>
