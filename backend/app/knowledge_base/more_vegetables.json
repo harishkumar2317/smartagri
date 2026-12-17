@@ -1,0 +1,338 @@
+[
+  {
+    "id": "okra_yellow_vein_mosaic",
+    "class_name": "Okra___Yellow_vein_mosaic",
+    "crop": "Okra",
+    "disease": "Yellow vein mosaic",
+    "pathogen": "Okra yellow vein mosaic virus (whitefly-transmitted)",
+    "scientific_name": "Bhendi yellow vein mosaic virus",
+    "type": "viral",
+    "category": "Vegetable",
+    "severity": {"level": "high", "impact": "Infected plants produce few or no marketable pods; early infection means total loss."},
+    "symptoms": ["Yellow network of veins on leaves", "Leaf yellowing and curling", "Stunted plants with few pods"],
+    "causes": ["Okra yellow vein mosaic virus", "Whitefly vector", "Infected volunteers and nearby fields"],
+    "favourable_conditions": ["High whitefly populations", "Warm dry weather", "Continuous okra planting"],
+    "spread": "Whiteflies (Bemisia tabaci) transmit the virus; infected plants are the source.",
+    "preventive_measures": ["Use tolerant varieties", "Rogue infected plants early", "Manage whitefly", "Avoid continuous okra"],
+    "organic_treatment": ["Neem oil for whitefly", "Yellow sticky traps", "Reflective mulch", "Border crops"],
+    "chemical_treatment": {
+      "active_ingredients": ["flonicamid", "spiromesifen (vector management only)"],
+      "safety_note": "No chemical cures the virus; pesticides only target whiteflies. Follow the label, protect pollinators and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with non-host cereals.",
+      "spacing": "45-60 cm between plants.",
+      "irrigation": "Balanced drip irrigation.",
+      "resistant_varieties": ["YVMV-tolerant okra varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Symptoms appear in seedlings", "Most plants are yellowing", "You need whitefly management advice"]
+  },
+  {
+    "id": "brinjal_little_leaf",
+    "class_name": "Brinjal___Little_leaf",
+    "crop": "Brinjal",
+    "disease": "Little leaf",
+    "pathogen": "Phytoplasma (leafhopper-transmitted)",
+    "scientific_name": "Candidatus Phytoplasma asteris",
+    "type": "bacterial",
+    "category": "Vegetable",
+    "severity": {"level": "high", "impact": "Affected plants stop fruiting entirely."},
+    "symptoms": ["Very small, pale leaves", "Short internodes and bushy growth", "Flower malformation and no fruit"],
+    "causes": ["Phytoplasma infection", "Leafhopper vector", "Infected weeds and volunteers"],
+    "favourable_conditions": ["High leafhopper populations", "Dry weather", "Nearby infected fields"],
+    "spread": "Leafhoppers (Hishimonus phycitis) transmit the phytoplasma while feeding.",
+    "preventive_measures": ["Rogue infected plants", "Manage leafhoppers", "Remove weed hosts", "Use tolerant varieties"],
+    "organic_treatment": ["Neem oil", "Yellow sticky traps", "Remove infected plants immediately"],
+    "chemical_treatment": {
+      "active_ingredients": ["imidacloprid (vector management only)", "acetamiprid"],
+      "safety_note": "No chemical cures the phytoplasma; products only reduce leafhoppers. Follow the label and protect pollinators."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with non-solanaceous crops.",
+      "spacing": "60-75 cm between plants.",
+      "irrigation": "Drip irrigation.",
+      "resistant_varieties": ["Little-leaf-tolerant brinjal varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Many plants become bushy and pale", "Fruiting stops early", "You need vector management advice"]
+  },
+  {
+    "id": "cabbage_black_rot",
+    "class_name": "Cabbage___Black_rot",
+    "crop": "Cabbage",
+    "disease": "Black rot",
+    "pathogen": "Xanthomonas campestris pv. campestris (bacterium)",
+    "scientific_name": "Xanthomonas campestris pv. campestris",
+    "type": "bacterial",
+    "category": "Vegetable",
+    "severity": {"level": "high", "impact": "Heads rot and become unmarketable; losses can be severe in wet seasons."},
+    "symptoms": ["V-shaped yellow lesions at leaf margins", "Blackened veins", "Head rot and foul smell"],
+    "causes": ["Contaminated seed and transplants", "Splashing water and insects", "Infected debris"],
+    "favourable_conditions": ["Warm humid weather", "Wet leaves and wounds", "Continuous brassica cropping"],
+    "spread": "Rain splash, insects, tools and seed spread the bacterium.",
+    "preventive_measures": ["Use certified hot-water-treated seed", "Rotate 2-3 years away from brassicas", "Avoid overhead irrigation", "Remove debris"],
+    "organic_treatment": ["Copper-based sprays early", "Remove infected plants", "Hot-water seed treatment"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper hydroxide", "copper oxychloride"],
+      "safety_note": "Bactericides only suppress disease. Follow the label, wear protection and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with cereals or legumes.",
+      "spacing": "45-60 cm between plants.",
+      "irrigation": "Drip or furrow at the base.",
+      "resistant_varieties": ["Black-rot-resistant cabbage hybrids for your region"]
+    },
+    "consult_agricultural_officer_when": ["V-shaped lesions spread to heads", "Many transplants die", "You need seed-treatment help"]
+  },
+  {
+    "id": "spinach_downy_mildew",
+    "class_name": "Spinach___Downy_mildew",
+    "crop": "Spinach",
+    "disease": "Downy mildew",
+    "pathogen": "Peronospora farinosa f. sp. spinaciae (oomycete)",
+    "scientific_name": "Peronospora farinosa",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "moderate", "impact": "Reduces leaf harvest quality and can wipe out young plantings."},
+    "symptoms": ["Pale yellow patches on upper leaves", "Grey-violet mould underneath", "Leaf curling and stunted growth"],
+    "causes": ["Airborne oomycete spores", "Cool humid weather", "Dense plantings"],
+    "favourable_conditions": ["Cool humid weather", "Leaf wetness", "Dense sowing"],
+    "spread": "Wind and splash spread spores; infected leaves and seed carry them over.",
+    "preventive_measures": ["Resistant varieties", "Wider spacing and airflow", "Avoid evening watering", "Rotate crops"],
+    "organic_treatment": ["Copper-based spray early", "Improve ventilation", "Remove infected leaves"],
+    "chemical_treatment": {
+      "active_ingredients": ["metalaxyl", "dimethomorph"],
+      "safety_note": "Spinach is a short-cycle crop: strictly respect the pre-harvest interval and follow the label."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2 years with non-spinach crops.",
+      "spacing": "15-20 cm between rows.",
+      "irrigation": "Morning drip irrigation.",
+      "resistant_varieties": ["Downy-mildew-resistant spinach varieties"]
+    },
+    "consult_agricultural_officer_when": ["Seedlings are dying in patches", "You need a short-cycle-safe fungicide", "Most leaves are affected"]
+  },
+  {
+    "id": "amaranth_leaf_spot",
+    "class_name": "Amaranth___Leaf_spot",
+    "crop": "Amaranth",
+    "disease": "Leaf spot",
+    "pathogen": "Cercospora spp. (fungus)",
+    "scientific_name": "Cercospora spp.",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "low", "impact": "Reduces the quality of leafy harvest; rarely fatal."},
+    "symptoms": ["Circular brown spots with grey centres", "Leaf yellowing", "Holes and leaf drop"],
+    "causes": ["Fungal spores", "Humid weather", "Dense sowing"],
+    "favourable_conditions": ["Warm humid weather", "Overhead watering", "Dense beds"],
+    "spread": "Splash and wind spread spores; debris carries the fungus.",
+    "preventive_measures": ["Adequate spacing", "Morning base watering", "Remove debris"],
+    "organic_treatment": ["Neem oil", "Copper-based spray early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper oxychloride", "mancozeb"],
+      "safety_note": "Short-cycle leafy crop: respect the pre-harvest interval and follow the label."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate leafy crops with cereals.",
+      "spacing": "20-25 cm between rows.",
+      "irrigation": "Morning base watering.",
+      "resistant_varieties": ["Vigorous local amaranth lines"]
+    },
+    "consult_agricultural_officer_when": ["Spots cover most leaves", "Market quality drops", "You need a food-safe control"]
+  },
+  {
+    "id": "carrot_leaf_blight",
+    "class_name": "Carrot___Leaf_blight",
+    "crop": "Carrot",
+    "disease": "Leaf blight",
+    "pathogen": "Alternaria dauci (fungus)",
+    "scientific_name": "Alternaria dauci",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "moderate", "impact": "Reduces root size and yield when foliage is destroyed early."},
+    "symptoms": ["Brown lesions on leaf margins", "Leaf blackening and collapse", "Smaller roots"],
+    "causes": ["Infected seed and debris", "Humid weather", "Dense sowing"],
+    "favourable_conditions": ["Warm humid weather", "Prolonged dew", "Continuous carrot cropping"],
+    "spread": "Wind and splash spread spores; seed and debris carry the fungus.",
+    "preventive_measures": ["Use clean seed", "Rotate crops", "Thin and space plants"],
+    "organic_treatment": ["Copper-based spray early", "Remove debris", "Neem oil"],
+    "chemical_treatment": {
+      "active_ingredients": ["azoxystrobin", "mancozeb"],
+      "safety_note": "Follow the label, wear protection and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with non-umbellifer crops.",
+      "spacing": "15-20 cm between rows.",
+      "irrigation": "Morning irrigation.",
+      "resistant_varieties": ["Leaf-blight-tolerant carrot varieties"]
+    },
+    "consult_agricultural_officer_when": ["Foliage collapses early", "Root yield drops", "You need a spray schedule"]
+  },
+  {
+    "id": "radish_alternaria_leaf_spot",
+    "class_name": "Radish___Leaf_spot",
+    "crop": "Radish",
+    "disease": "Alternaria leaf spot",
+    "pathogen": "Alternaria raphani (fungus)",
+    "scientific_name": "Alternaria raphani",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "low", "impact": "Mostly cosmetic on roots; can reduce leafy harvest."},
+    "symptoms": ["Dark spots with concentric rings", "Yellowing leaves", "Leaf drying"],
+    "causes": ["Seed-borne fungus", "Humid weather", "Dense sowing"],
+    "favourable_conditions": ["Warm humid weather", "Wet foliage", "Dense crops"],
+    "spread": "Wind and splash spread spores; seed carries the fungus.",
+    "preventive_measures": ["Clean seed", "Spacing", "Crop rotation"],
+    "organic_treatment": ["Neem oil", "Copper-based spray early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "azoxystrobin"],
+      "safety_note": "Follow the label and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2 years with cereals.",
+      "spacing": "15-20 cm between rows.",
+      "irrigation": "Morning watering.",
+      "resistant_varieties": ["Vigorous local radish varieties"]
+    },
+    "consult_agricultural_officer_when": ["Most leaves are spotted", "You need a food-safe option", "Symptoms appear on seedlings"]
+  },
+  {
+    "id": "beetroot_cercospora_leaf_spot",
+    "class_name": "Beetroot___Leaf_spot",
+    "crop": "Beetroot",
+    "disease": "Cercospora leaf spot",
+    "pathogen": "Cercospora beticola (fungus)",
+    "scientific_name": "Cercospora beticola",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "moderate", "impact": "Reduces root size and sugar content when defoliation is heavy."},
+    "symptoms": ["Small circular spots with grey centres and red-purple borders", "Leaf yellowing", "Defoliation"],
+    "causes": ["Fungal spores", "Humid weather", "Infected debris"],
+    "favourable_conditions": ["Warm humid weather", "Long dew periods", "Continuous beet cropping"],
+    "spread": "Wind and splash spread spores; debris and seed carry them.",
+    "preventive_measures": ["Rotate 2-3 years", "Remove debris", "Space rows", "Balanced nitrogen"],
+    "organic_treatment": ["Copper-based spray early", "Neem oil", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["difenoconazole", "mancozeb"],
+      "safety_note": "Follow the label, wear protection and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with cereals.",
+      "spacing": "20-30 cm between rows.",
+      "irrigation": "Morning watering.",
+      "resistant_varieties": ["Leaf-spot-tolerant beet varieties"]
+    },
+    "consult_agricultural_officer_when": ["Defoliation is heavy", "Root yield drops", "You need a spray schedule"]
+  },
+  {
+    "id": "beans_anthracnose",
+    "class_name": "Beans___Anthracnose",
+    "crop": "Beans",
+    "disease": "Anthracnose",
+    "pathogen": "Colletotrichum lindemuthianum (fungus)",
+    "scientific_name": "Colletotrichum lindemuthianum",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "high", "impact": "Seed-borne and can destroy pods and seedlings."},
+    "symptoms": ["Dark sunken lesions on pods", "Brown spots on leaves with dark veins", "Seedling damping-off"],
+    "causes": ["Infected seed", "Rain splash", "Debris"],
+    "favourable_conditions": ["Cool to warm humid weather", "Wet foliage", "Continuous bean cropping"],
+    "spread": "Rain splash and contaminated seed spread the fungus.",
+    "preventive_measures": ["Certified clean seed", "Rotate 2-3 years", "Avoid overhead irrigation", "Remove debris"],
+    "organic_treatment": ["Trichoderma seed treatment", "Copper-based spray early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["carbendazim", "azoxystrobin", "copper oxychloride"],
+      "safety_note": "Follow the label, wear protection and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with cereals.",
+      "spacing": "45-60 cm between rows.",
+      "irrigation": "Furrow or drip; avoid wetting leaves.",
+      "resistant_varieties": ["Anthracnose-resistant bean varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Pods show dark lesions", "Seedlings die in patches", "You need seed-treatment advice"]
+  },
+  {
+    "id": "pea_powdery_mildew",
+    "class_name": "Pea___Powdery_mildew",
+    "crop": "Pea",
+    "disease": "Powdery mildew",
+    "pathogen": "Erysiphe pisi (fungus)",
+    "scientific_name": "Erysiphe pisi",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "moderate", "impact": "Reduces pod fill and yield, especially in dry warm weather."},
+    "symptoms": ["White powdery coating on leaves and pods", "Yellowing and drying", "Poor pod filling"],
+    "causes": ["Airborne spores", "Susceptible varieties", "Dry days with humid nights"],
+    "favourable_conditions": ["Warm days and humid nights", "Dense stands", "Low rainfall"],
+    "spread": "Wind disperses spores between plants and fields.",
+    "preventive_measures": ["Resistant varieties", "Adequate spacing", "Balanced nutrition"],
+    "organic_treatment": ["Sulfur spray", "Potassium bicarbonate", "Prune dense growth"],
+    "chemical_treatment": {
+      "active_ingredients": ["sulfur", "hexaconazole", "azoxystrobin"],
+      "safety_note": "Do not spray sulfur in hot sun. Follow the label and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with cereals for 2 years.",
+      "spacing": "30-45 cm between rows.",
+      "irrigation": "Light morning irrigation.",
+      "resistant_varieties": ["Powdery-mildew-resistant pea varieties"]
+    },
+    "consult_agricultural_officer_when": ["Powder covers most leaves before flowering", "Pods are poorly filled", "You need a spray schedule"]
+  },
+  {
+    "id": "sweet_potato_leaf_spot",
+    "class_name": "Sweet_potato___Leaf_spot",
+    "crop": "Sweet potato",
+    "disease": "Leaf spot",
+    "pathogen": "Cercospora ipomoeae (fungus)",
+    "scientific_name": "Cercospora ipomoeae",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "low", "impact": "Rarely reduces tuber yield; more important in humid nurseries."},
+    "symptoms": ["Brown circular spots with grey centres", "Yellow halos", "Leaf yellowing"],
+    "causes": ["Fungal spores", "Humid weather", "Dense vines"],
+    "favourable_conditions": ["Warm humid weather", "Wet foliage", "Continuous sweet potato"],
+    "spread": "Wind and splash spread spores; debris carries them over.",
+    "preventive_measures": ["Rotate crops", "Avoid overhead watering", "Remove debris"],
+    "organic_treatment": ["Neem oil", "Copper-based spray early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "copper oxychloride"],
+      "safety_note": "Follow the label and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2 years with cereals or legumes.",
+      "spacing": "25-30 cm on ridges.",
+      "irrigation": "Furrow irrigation.",
+      "resistant_varieties": ["Vigorous local sweet potato varieties"]
+    },
+    "consult_agricultural_officer_when": ["Spots spread rapidly", "You need an organic option", "Tuber quality is affected"]
+  },
+  {
+    "id": "cassava_mosaic",
+    "class_name": "Cassava___Mosaic",
+    "crop": "Cassava",
+    "disease": "Mosaic disease",
+    "pathogen": "Cassava mosaic virus (whitefly-transmitted)",
+    "scientific_name": "African cassava mosaic virus",
+    "type": "viral",
+    "category": "Vegetable",
+    "severity": {"level": "high", "impact": "Can halve root yield and even eliminate a crop in severe epidemics."},
+    "symptoms": ["Yellow-green mosaic mottling", "Leaf distortion and reduced size", "Stunted plants with small roots"],
+    "causes": ["Cassava mosaic virus", "Whitefly vector", "Infected stem cuttings"],
+    "favourable_conditions": ["High whitefly populations", "Continuous cassava", "Infected planting material"],
+    "spread": "Whiteflies and infected stem cuttings spread the virus.",
+    "preventive_measures": ["Use certified virus-free cuttings", "Remove infected plants", "Manage whitefly", "Avoid continuous cassava"],
+    "organic_treatment": ["Neem oil for whitefly", "Roguing infected plants", "Clean planting material"],
+    "chemical_treatment": {
+      "active_ingredients": ["imidacloprid (vector management only)"],
+      "safety_note": "No chemical cures the virus. Follow the label, protect pollinators and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with legumes or cereals.",
+      "spacing": "1 m between plants on ridges.",
+      "irrigation": "Rainfed or supplemental furrow irrigation.",
+      "resistant_varieties": ["Mosaic-resistant cassava varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Mosaic appears in young plants", "Most of the field is stunted", "You need clean planting material"]
+  }
+]

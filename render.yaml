@@ -1,0 +1,23 @@
+# Render blueprint for the FastAPI backend (Docker).
+# The frontend is deployed separately to Vercel (see frontend/vercel.json).
+#
+# Render free instances have too little RAM for TensorFlow - use at least the
+# 2 GB plan, or deploy the backend Docker image to a host with >= 2 GB RAM.
+services:
+  - type: web
+    name: smartagri-api
+    runtime: docker
+    plan: standard
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: CONFIDENCE_THRESHOLD
+        value: "0.60"
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "30"
+      - key: LOG_LEVEL
+        value: INFO
+      # Update this to your deployed frontend origin after the Vercel deployment:
+      - key: CORS_ORIGINS
+        value: https://smart-agri.vercel.app,http://localhost:5173

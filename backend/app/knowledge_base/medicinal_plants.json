@@ -1,0 +1,338 @@
+[
+  {
+    "id": "neem_leaf_spot",
+    "class_name": "Neem___Leaf_spot",
+    "crop": "Neem",
+    "disease": "Leaf spot",
+    "pathogen": "Alternaria spp. (fungus)",
+    "scientific_name": "Alternaria spp.",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "moderate", "impact": "Cosmetic to moderate defoliation in nurseries; rarely kills mature trees."},
+    "symptoms": ["Brown circular spots with a yellow halo", "Spots merging into larger blotches", "Yellowing and premature leaf drop"],
+    "causes": ["Fungal spores on old leaves", "Humid rainy weather", "Dense nursery canopies"],
+    "favourable_conditions": ["High humidity and rain", "Dense canopy with poor airflow", "Wounded leaves"],
+    "spread": "Wind and rain splash spread spores from infected leaves and debris.",
+    "preventive_measures": ["Prune for airflow", "Remove fallen leaves", "Avoid overhead irrigation in nurseries"],
+    "organic_treatment": ["Neem-oil spray as a supporting treatment", "Copper-based fungicide early", "Sanitation pruning"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "copper oxychloride"],
+      "safety_note": "Follow the label, wear protection and respect the pre-harvest interval; neem leaves are used medicinally, so avoid residues."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a tree; keep the orchard floor clean.",
+      "spacing": "5-8 m between trees; wider in nurseries.",
+      "irrigation": "Deep watering at the base; keep leaves dry.",
+      "resistant_varieties": ["Select local Azadirachta indica lines with good vigour"]
+    },
+    "consult_agricultural_officer_when": ["Defoliation is severe in a nursery", "Spots appear on most trees", "You need a safe spray for a medicinal planting"]
+  },
+  {
+    "id": "tulsi_leaf_blight",
+    "class_name": "Tulsi___Leaf_blight",
+    "crop": "Tulsi (holy basil)",
+    "disease": "Leaf blight",
+    "pathogen": "Alternaria alternata (fungus)",
+    "scientific_name": "Alternaria alternata",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "moderate", "impact": "Reduces leaf harvest and quality in home gardens and nurseries."},
+    "symptoms": ["Dark brown irregular spots", "Leaf yellowing and drop", "Twig dieback"],
+    "causes": ["Fungal spores", "Humid weather and dense plants", "Infected debris"],
+    "favourable_conditions": ["Warm humid weather", "Crowded plants", "Wet leaves in the evening"],
+    "spread": "Wind and splash spread spores; debris carries the fungus over.",
+    "preventive_measures": ["Spacing and airflow", "Water at the base in the morning", "Remove infected leaves"],
+    "organic_treatment": ["Neem oil", "Copper-based product early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "copper oxychloride"],
+      "safety_note": "Follow the label and respect the harvest interval; tulsi leaves are consumed, so prefer cultural controls."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate pots or beds with other herbs for a season.",
+      "spacing": "30-45 cm between plants.",
+      "irrigation": "Morning drip or base watering.",
+      "resistant_varieties": ["Local Ocimum lines with good vigour"]
+    },
+    "consult_agricultural_officer_when": ["Blight spreads quickly after rain", "You need a food-safe control option", "Harvest quality is declining"]
+  },
+  {
+    "id": "aloe_leaf_spot",
+    "class_name": "Aloe___Leaf_spot",
+    "crop": "Aloe vera",
+    "disease": "Leaf spot",
+    "pathogen": "Alternaria alternata (fungus)",
+    "scientific_name": "Alternaria alternata",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "moderate", "impact": "Damages the gel quality of harvested leaves."},
+    "symptoms": ["Sunken brown spots on leaves", "Gel turning brown at the spot", "Leaf tip drying"],
+    "causes": ["Fungal spores", "Overwatering and overhead irrigation", "Leaf wounds"],
+    "favourable_conditions": ["High humidity", "Wet soil and leaves", "Crowded pots"],
+    "spread": "Splash and contaminated tools spread spores into wounds.",
+    "preventive_measures": ["Well-draining soil", "Water at the base", "Avoid leaf injury", "Space pots"],
+    "organic_treatment": ["Copper-based spray", "Improve drainage", "Remove infected leaves"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "copper hydroxide"],
+      "safety_note": "Follow the label and respect the pre-harvest interval; aloe gel is used on skin, so avoid residues."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Refresh potting media and rotate pots.",
+      "spacing": "30-60 cm between plants.",
+      "irrigation": "Infrequent deep watering with excellent drainage.",
+      "resistant_varieties": ["Vigorous local Aloe vera lines"]
+    },
+    "consult_agricultural_officer_when": ["Spots appear on most leaves", "Rot reaches the crown", "You need a safe treatment for cosmetic use"]
+  },
+  {
+    "id": "moringa_leaf_spot",
+    "class_name": "Moringa___Leaf_spot",
+    "crop": "Moringa",
+    "disease": "Leaf spot",
+    "pathogen": "Cercospora spp. (fungus)",
+    "scientific_name": "Cercospora spp.",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "low", "impact": "Mostly cosmetic; heavy infection reduces leaf harvest."},
+    "symptoms": ["Small circular brown spots with grey centres", "Leaf yellowing", "Leaflet drop"],
+    "causes": ["Fungal spores", "Humid weather", "Dense canopy"],
+    "favourable_conditions": ["Warm humid weather", "Overhead watering", "Crowded plants"],
+    "spread": "Wind and splash disperse spores; debris carries them over.",
+    "preventive_measures": ["Prune for airflow", "Remove debris", "Avoid overhead irrigation"],
+    "organic_treatment": ["Neem oil", "Copper-based product early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper oxychloride", "mancozeb"],
+      "safety_note": "Follow the label and respect the harvest interval; moringa leaves are eaten."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate beds with legumes or cereals.",
+      "spacing": "2-3 m between trees (coppice spacing).",
+      "irrigation": "Base watering in the morning.",
+      "resistant_varieties": ["Local Moringa oleifera lines with good vigour"]
+    },
+    "consult_agricultural_officer_when": ["Most leaves are spotted", "Defoliation reduces your harvest", "You need a food-safe spray"]
+  },
+  {
+    "id": "ashwagandha_leaf_blight",
+    "class_name": "Ashwagandha___Leaf_blight",
+    "crop": "Ashwagandha",
+    "disease": "Leaf blight",
+    "pathogen": "Alternaria alternata (fungus)",
+    "scientific_name": "Alternaria alternata",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "moderate", "impact": "Reduces root yield by limiting photosynthesis late in the season."},
+    "symptoms": ["Brown spots with concentric rings", "Leaf drying", "Stunted plants"],
+    "causes": ["Fungal spores", "Humid weather", "Crop residues"],
+    "favourable_conditions": ["Warm humid weather", "Dense stands", "Continuous cropping"],
+    "spread": "Wind and splash spread spores; residue and seed carry them over.",
+    "preventive_measures": ["Crop rotation", "Clean seed", "Proper spacing", "Remove debris"],
+    "organic_treatment": ["Trichoderma seed treatment", "Neem oil", "Copper-based spray early"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "azoxystrobin"],
+      "safety_note": "Follow the label, respect the pre-harvest interval and rotate actives."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2 years with cereals or pulses.",
+      "spacing": "20-30 cm between plants.",
+      "irrigation": "Light frequent irrigation; avoid waterlogging.",
+      "resistant_varieties": ["Vigorous local Withania somnifera lines"]
+    },
+    "consult_agricultural_officer_when": ["Blight spreads after rain", "Root harvest is small", "You need an organic-compliant plan"]
+  },
+  {
+    "id": "amla_rust",
+    "class_name": "Amla___Rust",
+    "crop": "Amla (Indian gooseberry)",
+    "disease": "Rust",
+    "pathogen": "Ravenelia emblicae (fungus)",
+    "scientific_name": "Ravenelia emblicae",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "moderate", "impact": "Defoliation reduces fruit yield and quality."},
+    "symptoms": ["Orange-brown pustules on leaves and fruit", "Yellowing and leaf drop", "Blemished fruit"],
+    "causes": ["Airborne rust spores", "Humid monsoon weather", "Dense canopy"],
+    "favourable_conditions": ["High humidity and rain", "Dense orchards", "Susceptible local trees"],
+    "spread": "Wind and rain spread spores from infected leaves and fruit.",
+    "preventive_measures": ["Prune for airflow", "Remove infected debris", "Balanced nutrition"],
+    "organic_treatment": ["Sulfur-based spray", "Copper-based products", "Sanitation pruning"],
+    "chemical_treatment": {
+      "active_ingredients": ["tebuconazole", "copper oxychloride"],
+      "safety_note": "Follow the label and respect the pre-harvest interval; fruit is eaten."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a perennial orchard.",
+      "spacing": "6-8 m between trees.",
+      "irrigation": "Drip irrigation; keep foliage dry.",
+      "resistant_varieties": ["Rust-tolerant amla cultivars for your region"]
+    },
+    "consult_agricultural_officer_when": ["Rust appears on fruit", "Leaves drop heavily in the monsoon", "You need an orchard spray plan"]
+  },
+  {
+    "id": "henna_leaf_spot",
+    "class_name": "Henna___Leaf_spot",
+    "crop": "Henna",
+    "disease": "Leaf spot",
+    "pathogen": "Cercospora spp. (fungus)",
+    "scientific_name": "Cercospora lawsoniae",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "moderate", "impact": "Reduces the yield and quality of harvested henna leaves."},
+    "symptoms": ["Brown circular spots with grey centres", "Yellowed leaves", "Premature leaf fall"],
+    "causes": ["Fungal spores", "Humid weather", "Dense hedges"],
+    "favourable_conditions": ["Warm humid weather", "Dense unpruned hedges", "Wet foliage"],
+    "spread": "Splash and wind spread spores; fallen leaves carry the fungus over.",
+    "preventive_measures": ["Prune regularly", "Remove fallen leaves", "Avoid overhead watering"],
+    "organic_treatment": ["Neem oil", "Copper-based spray early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "copper oxychloride"],
+      "safety_note": "Follow the label and respect the harvest interval; henna leaves are used cosmetically."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate hedge rows with other crops where practical.",
+      "spacing": "1-2 m between hedge plants.",
+      "irrigation": "Base irrigation in the morning.",
+      "resistant_varieties": ["Local Lawsonia inermis lines with good leaf colour"]
+    },
+    "consult_agricultural_officer_when": ["Spots cover most leaves", "Leaf harvest quality drops", "You need a safe spray"]
+  },
+  {
+    "id": "betel_foot_rot",
+    "class_name": "Betel___Foot_rot",
+    "crop": "Betel vine",
+    "disease": "Foot rot",
+    "pathogen": "Phytophthora spp. (oomycete)",
+    "scientific_name": "Phytophthora parasitica",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "high", "impact": "Can kill vines rapidly in waterlogged gardens."},
+    "symptoms": ["Wilting and yellowing of vines", "Collar and root blackening", "Leaf drop and vine death"],
+    "causes": ["Waterlogging", "Soil-borne Phytophthora", "Infected vines and soil"],
+    "favourable_conditions": ["Heavy rain and poor drainage", "Warm humid soil", "Continuous betel cultivation"],
+    "spread": "Water, soil and infected vines spread the oomycete.",
+    "preventive_measures": ["Raised beds and drainage", "Healthy planting material", "Avoid moving soil between gardens"],
+    "organic_treatment": ["Trichoderma and neem cake", "Immediate drainage", "Remove infected vines"],
+    "chemical_treatment": {
+      "active_ingredients": ["metalaxyl-mancozeb", "copper oxychloride"],
+      "safety_note": "Drench per label, wear protective equipment and respect the harvest interval; betel leaves are chewed."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Shift to a non-host crop for 2 years on affected plots.",
+      "spacing": "Rows with support stakes and airflow.",
+      "irrigation": "Drainage channels; never let water stand at the collar.",
+      "resistant_varieties": ["Foot-rot-tolerant betel varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Vines collapse in patches", "Collar blackening appears", "You need a drainage and drench plan"]
+  },
+  {
+    "id": "brahmi_leaf_spot",
+    "class_name": "Brahmi___Leaf_spot",
+    "crop": "Brahmi",
+    "disease": "Leaf spot",
+    "pathogen": "Cercospora spp. (fungus)",
+    "scientific_name": "Cercospora spp.",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "moderate", "impact": "Reduces herbage quality in aquaponics and nurseries."},
+    "symptoms": ["Small brown spots with yellow halos", "Leaf yellowing", "Stunted creeping growth"],
+    "causes": ["Fungal spores", "Wet foliage", "Crowded shallow water beds"],
+    "favourable_conditions": ["High humidity", "Dense mats of plants", "Splashing water"],
+    "spread": "Water splash and contaminated tools spread spores.",
+    "preventive_measures": ["Good spacing", "Clean water", "Remove infected leaves"],
+    "organic_treatment": ["Neem oil", "Copper-based spray early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper oxychloride", "mancozeb"],
+      "safety_note": "Follow the label and harvest interval; brahmi is used as a medicinal herb."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Refresh beds with clean media each season.",
+      "spacing": "15-30 cm between clumps.",
+      "irrigation": "Clean, non-stagnant water.",
+      "resistant_varieties": ["Vigorous local Bacopa monnieri lines"]
+    },
+    "consult_agricultural_officer_when": ["Spots spread across beds", "You need an organic-compliant treatment", "Quality for sale is affected"]
+  },
+  {
+    "id": "lemongrass_rust",
+    "class_name": "Lemongrass___Rust",
+    "crop": "Lemongrass",
+    "disease": "Rust",
+    "pathogen": "Puccinia nakanishikii (fungus)",
+    "scientific_name": "Puccinia nakanishikii",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "moderate", "impact": "Reduces oil yield and biomass."},
+    "symptoms": ["Orange-brown pustules on leaves", "Yellowing leaf tips", "Reduced growth"],
+    "causes": ["Airborne rust spores", "Humid weather", "Dense clumps"],
+    "favourable_conditions": ["High humidity and dew", "Dense planting", "Excess nitrogen"],
+    "spread": "Wind spreads spores between clumps and fields.",
+    "preventive_measures": ["Wider spacing", "Balanced nitrogen", "Harvest and prune regularly"],
+    "organic_treatment": ["Sulfur spray early", "Prune infected leaves", "Improve airflow"],
+    "chemical_treatment": {
+      "active_ingredients": ["propiconazole", "azoxystrobin"],
+      "safety_note": "Follow the label and pre-harvest interval; essential oil is extracted from leaves."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with legumes every 2-3 years.",
+      "spacing": "45-60 cm between slips.",
+      "irrigation": "Morning irrigation only.",
+      "resistant_varieties": ["Rust-tolerant lemongrass lines"]
+    },
+    "consult_agricultural_officer_when": ["Rust covers new leaves", "Oil yield declines", "You need a distillation-safe spray plan"]
+  },
+  {
+    "id": "sarpagandha_leaf_spot",
+    "class_name": "Sarpagandha___Leaf_spot",
+    "crop": "Sarpagandha",
+    "disease": "Leaf spot",
+    "pathogen": "Alternaria spp. (fungus)",
+    "scientific_name": "Alternaria spp.",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "moderate", "impact": "Reduces root growth in commercial cultivation."},
+    "symptoms": ["Brown spots with rings", "Leaf drying", "Stunted plants"],
+    "causes": ["Fungal spores", "Humid weather", "Crop debris"],
+    "favourable_conditions": ["Warm humid weather", "Dense beds", "Continuous cropping"],
+    "spread": "Wind and splash spread spores; debris carries them over.",
+    "preventive_measures": ["Rotation", "Spacing", "Remove debris"],
+    "organic_treatment": ["Trichoderma", "Neem oil", "Copper-based spray early"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "copper oxychloride"],
+      "safety_note": "Follow the label and pre-harvest interval; roots are used medicinally."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2 years with cereals.",
+      "spacing": "30-45 cm between plants.",
+      "irrigation": "Moderate watering with drainage.",
+      "resistant_varieties": ["Vigorous local Rauvolfia serpentina lines"]
+    },
+    "consult_agricultural_officer_when": ["Spots spread after rain", "Root yield drops", "You need an organic-compliant plan"]
+  },
+  {
+    "id": "curry_leaf_leaf_spot",
+    "class_name": "Curry_leaf___Leaf_spot",
+    "crop": "Curry leaf",
+    "disease": "Leaf spot",
+    "pathogen": "Cercospora spp. (fungus)",
+    "scientific_name": "Cercospora spp.",
+    "type": "fungal",
+    "category": "Medicinal plant",
+    "severity": {"level": "low", "impact": "Reduces the quality of harvested curry leaves."},
+    "symptoms": ["Brown spots with grey centres", "Leaf yellowing", "Leaf drop"],
+    "causes": ["Fungal spores", "Humid weather", "Dense shrubs"],
+    "favourable_conditions": ["Warm humid weather", "Overhead watering", "Dense growth"],
+    "spread": "Wind and splash spread spores; debris carries them over.",
+    "preventive_measures": ["Prune for airflow", "Remove debris", "Base watering"],
+    "organic_treatment": ["Neem oil", "Copper-based product early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper oxychloride", "mancozeb"],
+      "safety_note": "Follow the label and harvest interval; curry leaves are eaten."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Refresh beds or pots each season.",
+      "spacing": "1-2 m between shrubs.",
+      "irrigation": "Morning base watering.",
+      "resistant_varieties": ["Vigorous local Murraya koenigii lines"]
+    },
+    "consult_agricultural_officer_when": ["Most leaves are spotted", "Harvest quality declines", "You need a food-safe spray"]
+  }
+]

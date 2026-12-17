@@ -1,0 +1,28 @@
+{
+  "mode": "quick",
+  "classes": [
+    "Apple___Apple_scab",
+    "Apple___healthy",
+    "Corn___Common_rust",
+    "Corn___Northern_Leaf_Blight",
+    "Grape___Black_rot",
+    "Grape___healthy",
+    "Pepper_bell___Bacterial_spot",
+    "Pepper_bell___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ],
+  "num_classes": 14,
+  "phase1_epochs": 8,
+  "phase2_epochs": 4,
+  "fine_tune_at": 8,
+  "batch_size": 16,
+  "test_accuracy": 0.9391691394658753,
+  "test_macro_f1": 0.9381751322952647,
+  "best_val_accuracy": 0.9609375,
+  "note": "Quick mode verifies the pipeline; these numbers are not representative of field accuracy."
+}

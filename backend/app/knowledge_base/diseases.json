@@ -1,0 +1,874 @@
+[
+  {
+    "id": "apple_apple_scab",
+    "class_name": "Apple___Apple_scab",
+    "crop": "Apple",
+    "disease": "Apple scab",
+    "pathogen": "Venturia inaequalis (fungus)",
+    "scientific_name": "Venturia inaequalis",
+    "type": "fungal",
+    "severity": {
+      "level": "moderate",
+      "impact": "Reduces fruit quality and market value; heavy defoliation weakens the tree."
+    },
+    "symptoms": [
+      "Olive-green, velvety spots on leaves that turn dark brown to black",
+      "Yellowing leaves followed by premature leaf drop",
+      "Dark, scabby, cracked lesions on fruit"
+    ],
+    "causes": [
+      "Infection by Venturia inaequalis",
+      "Overwintering fungal structures in fallen infected leaves",
+      "Prolonged wet foliage during spring"
+    ],
+    "favourable_conditions": [
+      "Temperatures of 18-24 C",
+      "Extended leaf wetness (several hours) from rain, dew or fog",
+      "Dense canopies with poor airflow"
+    ],
+    "spread": "Rain splash and wind carry ascospores from fallen leaves in spring, then conidia from lesions through the season.",
+    "preventive_measures": [
+      "Rake and destroy fallen leaves around the tree",
+      "Prune to open the canopy and speed leaf drying",
+      "Avoid overhead irrigation",
+      "Choose scab-resistant cultivars where possible"
+    ],
+    "organic_treatment": [
+      "Apply sulfur or copper-based products at bud break according to label directions",
+      "Use potassium bicarbonate or neem oil as a supporting spray",
+      "Maintain orchard sanitation and remove infected fruit"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [
+        "captan",
+        "myclobutanil",
+        "dodine"
+      ],
+      "safety_note": "Follow the product label exactly, wear gloves and a mask, respect the pre-harvest interval, and rotate modes of action to limit resistance. Consult a licensed advisor before spraying."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a perennial orchard; instead remove fallen leaves and mummified fruit every season.",
+      "spacing": "Keep 4-6 m between trees and prune for open, well-ventilated canopies.",
+      "irrigation": "Drip irrigation at the base; avoid getting leaves wet.",
+      "resistant_varieties": [
+        "Liberty",
+        "Enterprise",
+        "GoldRush"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Scab appears on fruit before harvest",
+      "More than 20% of leaves are affected despite treatment",
+      "You need help choosing approved fungicides for your region"
+    ],
+    "category": "Fruit",
+    "image_urls": [
+      "/library-images/apple_apple_scab_1.jpg",
+      "/library-images/apple_apple_scab_2.jpg"
+    ]
+  },
+  {
+    "id": "apple_healthy",
+    "class_name": "Apple___healthy",
+    "crop": "Apple",
+    "disease": "Healthy",
+    "pathogen": "None",
+    "scientific_name": null,
+    "type": "healthy",
+    "severity": {
+      "level": "healthy",
+      "impact": "No disease detected."
+    },
+    "symptoms": [
+      "Uniform green leaves",
+      "No visible lesions, spots or wilting"
+    ],
+    "causes": [
+      "No disease detected"
+    ],
+    "favourable_conditions": [
+      "Good nutrition, pruning and orchard sanitation"
+    ],
+    "spread": "Not applicable.",
+    "preventive_measures": [
+      "Inspect trees weekly during the growing season",
+      "Remove fallen leaves and prune dead wood",
+      "Keep balanced nutrition and mulch"
+    ],
+    "organic_treatment": [
+      "No treatment needed; maintain compost mulch and beneficial habitat"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [],
+      "safety_note": "No chemical treatment is needed for a healthy leaf."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to perennials; rotate cover crops in the orchard floor instead.",
+      "spacing": "4-6 m between trees.",
+      "irrigation": "Deep, infrequent drip or basin watering.",
+      "resistant_varieties": [
+        "Liberty",
+        "Enterprise"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "New spots, wilting or yellowing appear and spread quickly"
+    ],
+    "category": "Fruit",
+    "image_urls": [
+      "/library-images/apple_healthy_1.jpg",
+      "/library-images/apple_healthy_2.jpg"
+    ]
+  },
+  {
+    "id": "corn_common_rust",
+    "class_name": "Corn___Common_rust",
+    "crop": "Corn",
+    "disease": "Common rust",
+    "pathogen": "Puccinia sorghi (fungus)",
+    "scientific_name": "Puccinia sorghi",
+    "type": "fungal",
+    "severity": {
+      "level": "moderate",
+      "impact": "Usually limited yield loss; severe early infections can reduce grain fill."
+    },
+    "symptoms": [
+      "Small cinnamon-brown pustules on both leaf surfaces",
+      "Pustules rupture the epidermis and release orange-brown powder",
+      "Pustules turn dark brown to black late in the season"
+    ],
+    "causes": [
+      "Airborne spores of Puccinia sorghi",
+      "Susceptible hybrid",
+      "Humid, moderately cool weather"
+    ],
+    "favourable_conditions": [
+      "Temperatures around 16-25 C",
+      "High humidity, dew or 6-8 hours of leaf wetness",
+      "Dense planting"
+    ],
+    "spread": "Urediniospores are carried long distances by wind and infect new leaves under humid conditions.",
+    "preventive_measures": [
+      "Plant resistant or tolerant hybrids",
+      "Use balanced nitrogen without excess",
+      "Avoid very dense stands"
+    ],
+    "organic_treatment": [
+      "Grow resistant hybrids as the main defence",
+      "Apply neem oil or sulfur early if allowed by the label",
+      "Remove heavily infected lower leaves"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [
+        "azoxystrobin",
+        "propiconazole",
+        "pyraclostrobin"
+      ],
+      "safety_note": "Fungicides are rarely economic for common rust. Follow label rates, wear protective equipment and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate corn with legumes or other non-host crops for one season.",
+      "spacing": "Plant at recommended row and plant densities for good airflow.",
+      "irrigation": "Avoid overhead irrigation in the evening; water early.",
+      "resistant_varieties": [
+        "Hybrids rated resistant to common rust in your region"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Pustules cover upper leaves before tasseling",
+      "Yield expectations drop sharply",
+      "You are unsure whether rust or another disease is present"
+    ],
+    "category": "Cereal",
+    "image_urls": [
+      "/library-images/corn_common_rust_1.jpg",
+      "/library-images/corn_common_rust_2.jpg"
+    ]
+  },
+  {
+    "id": "corn_northern_leaf_blight",
+    "class_name": "Corn___Northern_Leaf_Blight",
+    "crop": "Corn",
+    "disease": "Northern leaf blight",
+    "pathogen": "Exserohilum turcicum (fungus)",
+    "scientific_name": "Exserohilum turcicum",
+    "type": "fungal",
+    "severity": {
+      "level": "moderate",
+      "impact": "Can cause 10-30% yield loss when lesions reach upper leaves before silking."
+    },
+    "symptoms": [
+      "Long, cigar-shaped grey-green to tan lesions (3-20 cm)",
+      "Lesions start on lower leaves and move upward",
+      "Dark spore masses inside lesions in humid weather"
+    ],
+    "causes": [
+      "Infection by Exserohilum turcicum",
+      "Infected crop residue",
+      "Susceptible hybrid"
+    ],
+    "favourable_conditions": [
+      "Temperatures of 18-27 C",
+      "Prolonged leaf wetness and high humidity",
+      "Continuous corn and surface residue"
+    ],
+    "spread": "Wind and rain splash spread conidia from residue and older lesions.",
+    "preventive_measures": [
+      "Use resistant hybrids",
+      "Rotate crops and bury or remove residue",
+      "Avoid excessive nitrogen"
+    ],
+    "organic_treatment": [
+      "Remove infected lower leaves where practical",
+      "Apply neem-based products at early lesion stages",
+      "Keep residue down through tillage or cover crops"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [
+        "azoxystrobin",
+        "propiconazole",
+        "mancozeb"
+      ],
+      "safety_note": "Apply only when disease pressure justifies it. Follow label dose, protective equipment and pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate at least one year with soybean or another non-host.",
+      "spacing": "Standard row spacing with good plant population control.",
+      "irrigation": "Early-morning watering; avoid prolonged leaf wetness.",
+      "resistant_varieties": [
+        "Hybrids with NLB resistance ratings (e.g. Ht genes)"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Lesions reach the ear leaf before tasseling",
+      "More than 20% of leaf area is affected",
+      "You plan a fungicide application and need timing advice"
+    ],
+    "category": "Cereal",
+    "image_urls": [
+      "/library-images/corn_northern_leaf_blight_1.jpg",
+      "/library-images/corn_northern_leaf_blight_2.jpg"
+    ]
+  },
+  {
+    "id": "grape_black_rot",
+    "class_name": "Grape___Black_rot",
+    "crop": "Grape",
+    "disease": "Black rot",
+    "pathogen": "Guignardia bidwellii (fungus)",
+    "scientific_name": "Guignardia bidwellii",
+    "type": "fungal",
+    "severity": {
+      "level": "high",
+      "impact": "Can destroy most of the crop if berries are infected."
+    },
+    "symptoms": [
+      "Small brown circular leaf spots with dark borders and black dots (pycnidia)",
+      "Brown lesions on shoots and tendrils",
+      "Berries shrivel into hard black mummies"
+    ],
+    "causes": [
+      "Infection by Guignardia bidwellii",
+      "Overwintered mummified berries",
+      "Warm, wet weather during bloom"
+    ],
+    "favourable_conditions": [
+      "Temperatures of 20-27 C",
+      "Rain or fog during bloom to fruit set",
+      "Infected debris left in the vineyard"
+    ],
+    "spread": "Rain splashes conidia from mummies and lesions; wind spreads ascospores.",
+    "preventive_measures": [
+      "Remove and destroy mummified berries and infected canes",
+      "Train vines for airflow and sunlight",
+      "Keep the vineyard floor clean"
+    ],
+    "organic_treatment": [
+      "Apply copper or sulfur sprays from bud break through bloom per label",
+      "Remove infected leaves and berries immediately",
+      "Use compost-extract teas as a supporting measure"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [
+        "mancozeb",
+        "myclobutanil",
+        "captan"
+      ],
+      "safety_note": "Follow the label, wear protective equipment, respect the pre-harvest interval, and alternate products to prevent resistance."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to vines; renovate rows and remove old debris instead.",
+      "spacing": "1.5-2.5 m between vines with open canopies.",
+      "irrigation": "Drip irrigation; keep fruit zone dry.",
+      "resistant_varieties": [
+        "Chambourcin",
+        "Norton",
+        "Resistant muscadine cultivars"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Mummies reappear every season",
+      "Berries are affected before veraison",
+      "You need a spray programme for your region"
+    ],
+    "category": "Fruit",
+    "image_urls": [
+      "/library-images/grape_black_rot_1.jpg",
+      "/library-images/grape_black_rot_2.jpg"
+    ]
+  },
+  {
+    "id": "grape_healthy",
+    "class_name": "Grape___healthy",
+    "crop": "Grape",
+    "disease": "Healthy",
+    "pathogen": "None",
+    "scientific_name": null,
+    "type": "healthy",
+    "severity": {
+      "level": "healthy",
+      "impact": "No disease detected."
+    },
+    "symptoms": [
+      "Uniform green leaves",
+      "No spots, necrosis or curling"
+    ],
+    "causes": [
+      "No disease detected"
+    ],
+    "favourable_conditions": [
+      "Good vineyard sanitation and canopy management"
+    ],
+    "spread": "Not applicable.",
+    "preventive_measures": [
+      "Prune and train for airflow",
+      "Remove fallen leaves and mummies",
+      "Scout weekly"
+    ],
+    "organic_treatment": [
+      "No treatment needed; maintain canopy management and compost"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [],
+      "safety_note": "No chemical treatment is needed for a healthy leaf."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to vines; maintain the vineyard floor with cover crops.",
+      "spacing": "1.5-2.5 m between vines.",
+      "irrigation": "Drip irrigation, limited deficit strategies during ripening.",
+      "resistant_varieties": [
+        "Chambourcin",
+        "Norton"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Spots, yellowing or wilting appear and spread"
+    ],
+    "category": "Fruit",
+    "image_urls": [
+      "/library-images/grape_healthy_1.jpg",
+      "/library-images/grape_healthy_2.jpg"
+    ]
+  },
+  {
+    "id": "pepper_bell_bacterial_spot",
+    "class_name": "Pepper_bell___Bacterial_spot",
+    "crop": "Pepper",
+    "disease": "Bacterial spot",
+    "pathogen": "Xanthomonas euvesicatoria (bacterium)",
+    "scientific_name": "Xanthomonas euvesicatoria",
+    "type": "bacterial",
+    "severity": {
+      "level": "high",
+      "impact": "Defoliation and unmarketable fruit; losses can exceed 50% in wet seasons."
+    },
+    "symptoms": [
+      "Small water-soaked spots turning brown with a yellow halo",
+      "Raised, scabby spots on fruit",
+      "Leaf yellowing and drop"
+    ],
+    "causes": [
+      "Contaminated seed or transplants",
+      "Infected crop debris",
+      "Splashing water and wet leaves"
+    ],
+    "favourable_conditions": [
+      "Warm weather (24-30 C)",
+      "Rain, overhead irrigation and high humidity",
+      "Dense planting"
+    ],
+    "spread": "Rain splash, contaminated tools, hands, seed and volunteers spread the bacterium.",
+    "preventive_measures": [
+      "Use certified disease-free seed and transplants",
+      "Rotate at least 2 years away from peppers and tomatoes",
+      "Stake plants and avoid overhead irrigation",
+      "Disinfect tools and hands"
+    ],
+    "organic_treatment": [
+      "Apply copper-based products early per label",
+      "Remove and destroy infected leaves and debris",
+      "Hot-water seed treatment (52 C for 20 minutes) before sowing"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [
+        "copper hydroxide",
+        "copper octanoate",
+        "mancozeb (tank mix)"
+      ],
+      "safety_note": "Bactericides only suppress the disease. Follow the label, wear protection, respect the pre-harvest interval, and avoid excessive copper which can damage plants."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 year rotation with cereals or legumes.",
+      "spacing": "45-60 cm between plants with good airflow.",
+      "irrigation": "Drip irrigation at the base.",
+      "resistant_varieties": [
+        "Resistant bell cultivars where available"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Spots appear on fruit early in the season",
+      "Defoliation exceeds 25%",
+      "You need a region-specific bactericide plan"
+    ],
+    "category": "Vegetable",
+    "image_urls": [
+      "/library-images/pepper_bell_bacterial_spot_1.jpg",
+      "/library-images/pepper_bell_bacterial_spot_2.jpg"
+    ]
+  },
+  {
+    "id": "pepper_bell_healthy",
+    "class_name": "Pepper_bell___healthy",
+    "crop": "Pepper",
+    "disease": "Healthy",
+    "pathogen": "None",
+    "scientific_name": null,
+    "type": "healthy",
+    "severity": {
+      "level": "healthy",
+      "impact": "No disease detected."
+    },
+    "symptoms": [
+      "Uniform green leaves",
+      "No spots or yellow halos"
+    ],
+    "causes": [
+      "No disease detected"
+    ],
+    "favourable_conditions": [
+      "Good spacing, clean seed and balanced nutrition"
+    ],
+    "spread": "Not applicable.",
+    "preventive_measures": [
+      "Use certified seed",
+      "Rotate crops",
+      "Water at the base",
+      "Scout weekly"
+    ],
+    "organic_treatment": [
+      "No treatment needed; maintain compost and mulch"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [],
+      "safety_note": "No chemical treatment is needed for a healthy leaf."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 year rotation with cereals or legumes.",
+      "spacing": "45-60 cm between plants.",
+      "irrigation": "Drip irrigation at the base.",
+      "resistant_varieties": [
+        "Resistant bell cultivars where available"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Spots, curling or wilting appear and spread"
+    ],
+    "category": "Vegetable",
+    "image_urls": [
+      "/library-images/pepper_bell_healthy_1.jpg",
+      "/library-images/pepper_bell_healthy_2.jpg"
+    ]
+  },
+  {
+    "id": "potato_early_blight",
+    "class_name": "Potato___Early_blight",
+    "crop": "Potato",
+    "disease": "Early blight",
+    "pathogen": "Alternaria solani (fungus)",
+    "scientific_name": "Alternaria solani",
+    "type": "fungal",
+    "severity": {
+      "level": "moderate",
+      "impact": "Reduces photosynthetic area; yield loss of 10-30% is common if untreated."
+    },
+    "symptoms": [
+      "Dark brown target-like spots with concentric rings on older leaves",
+      "Yellow halo around lesions",
+      "Tuber surface lesions at harvest"
+    ],
+    "causes": [
+      "Infection by Alternaria solani",
+      "Infected seed tubers and debris",
+      "Plant stress (low nitrogen, drought)"
+    ],
+    "favourable_conditions": [
+      "Warm days around 24-29 C",
+      "Alternating wet and dry periods",
+      "High humidity and plant stress"
+    ],
+    "spread": "Wind and rain spread spores; infected tubers and volunteer plants carry the pathogen between seasons.",
+    "preventive_measures": [
+      "Rotate 2-3 years with non-solanaceous crops",
+      "Use certified seed tubers",
+      "Balanced fertility and adequate irrigation",
+      "Remove volunteer potatoes"
+    ],
+    "organic_treatment": [
+      "Copper or Bacillus subtilis products early in the epidemic",
+      "Remove infected lower leaves",
+      "Mulch to reduce soil splash"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [
+        "chlorothalonil",
+        "mancozeb",
+        "azoxystrobin (rotate)"
+      ],
+      "safety_note": "Follow label rates, wear protective equipment, respect the pre-harvest interval, and rotate modes of action to slow resistance."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with maize, beans or small grains.",
+      "spacing": "25-35 cm within rows, 75-90 cm between rows.",
+      "irrigation": "Consistent moisture; avoid evening overhead watering.",
+      "resistant_varieties": [
+        "Moderately resistant commercial cultivars in your region"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Lesions reach the upper leaves before tuber bulking",
+      "More than 30% of foliage is affected",
+      "You need a spray schedule for your climate"
+    ],
+    "category": "Vegetable",
+    "image_urls": [
+      "/library-images/potato_early_blight_1.jpg",
+      "/library-images/potato_early_blight_2.jpg"
+    ]
+  },
+  {
+    "id": "potato_late_blight",
+    "class_name": "Potato___Late_blight",
+    "crop": "Potato",
+    "disease": "Late blight",
+    "pathogen": "Phytophthora infestans (oomycete)",
+    "scientific_name": "Phytophthora infestans",
+    "type": "fungal",
+    "severity": {
+      "level": "high",
+      "impact": "Can destroy the crop within days; historically the cause of the Irish potato famine."
+    },
+    "symptoms": [
+      "Water-soaked grey-green patches that turn dark brown",
+      "White fuzzy growth on the underside of lesions in humid weather",
+      "Rapid collapse of foliage",
+      "Brown, firm rot in tubers"
+    ],
+    "causes": [
+      "Infection by Phytophthora infestans",
+      "Infected seed tubers and cull piles",
+      "Cool, wet weather"
+    ],
+    "favourable_conditions": [
+      "Temperatures of 15-22 C",
+      "Long leaf wetness and high humidity",
+      "Fog, rain and dense canopies"
+    ],
+    "spread": "Wind and rain spread sporangia rapidly; infected tubers and cull piles start new outbreaks.",
+    "preventive_measures": [
+      "Use certified seed and resistant varieties",
+      "Destroy cull piles and volunteers",
+      "Improve airflow and avoid overhead irrigation",
+      "Scout daily during cool wet weather"
+    ],
+    "organic_treatment": [
+      "Copper hydroxide early and repeatedly per label",
+      "Remove and destroy infected plants (do not compost)",
+      "Harvest tubers in dry weather and cure them well"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [
+        "chlorothalonil",
+        "mancozeb",
+        "mefenoxam",
+        "cymoxanil"
+      ],
+      "safety_note": "Late blight requires urgent action. Follow the label, wear full protective equipment, respect the pre-harvest interval, and rotate modes of action because resistance is common."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with non-solanaceous crops.",
+      "spacing": "25-35 cm within rows, 75-90 cm between rows.",
+      "irrigation": "Drip or furrow in the morning; keep foliage dry overnight.",
+      "resistant_varieties": [
+        "Sarpo Mira",
+        "Defender",
+        "Jubilee (varies by region)"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Dark water-soaked lesions appear with white mould",
+      "The disease spreads between plants within days",
+      "Regional late-blight warnings are issued"
+    ],
+    "category": "Vegetable",
+    "image_urls": [
+      "/library-images/potato_late_blight_1.jpg",
+      "/library-images/potato_late_blight_2.jpg"
+    ]
+  },
+  {
+    "id": "potato_healthy",
+    "class_name": "Potato___healthy",
+    "crop": "Potato",
+    "disease": "Healthy",
+    "pathogen": "None",
+    "scientific_name": null,
+    "type": "healthy",
+    "severity": {
+      "level": "healthy",
+      "impact": "No disease detected."
+    },
+    "symptoms": [
+      "Uniform green compound leaves",
+      "No lesions or yellowing"
+    ],
+    "causes": [
+      "No disease detected"
+    ],
+    "favourable_conditions": [
+      "Certified seed, rotation and balanced fertility"
+    ],
+    "spread": "Not applicable.",
+    "preventive_measures": [
+      "Use certified seed",
+      "Rotate crops",
+      "Scout weekly",
+      "Hill soil around stems"
+    ],
+    "organic_treatment": [
+      "No treatment needed; maintain mulch and compost"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [],
+      "safety_note": "No chemical treatment is needed for a healthy leaf."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with non-solanaceous crops.",
+      "spacing": "25-35 cm within rows.",
+      "irrigation": "Consistent soil moisture, avoid waterlogging.",
+      "resistant_varieties": [
+        "Late-blight-resistant cultivars such as Sarpo Mira"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Dark spots, wilting or yellowing appear and spread"
+    ],
+    "category": "Vegetable",
+    "image_urls": [
+      "/library-images/potato_healthy_1.jpg",
+      "/library-images/potato_healthy_2.jpg"
+    ]
+  },
+  {
+    "id": "tomato_early_blight",
+    "class_name": "Tomato___Early_blight",
+    "crop": "Tomato",
+    "disease": "Early blight",
+    "pathogen": "Alternaria solani (fungus)",
+    "scientific_name": "Alternaria solani",
+    "type": "fungal",
+    "severity": {
+      "level": "moderate",
+      "impact": "Defoliation and sunscald; yield loss of 20-40% in untreated fields."
+    },
+    "symptoms": [
+      "Concentric dark brown target-like spots on lower, older leaves",
+      "Yellow halo and leaf drop",
+      "Dark lesions on stems and fruit at the stem end"
+    ],
+    "causes": [
+      "Infection by Alternaria solani",
+      "Infected debris and seed",
+      "Plant stress and wet foliage"
+    ],
+    "favourable_conditions": [
+      "Warm humid weather (24-29 C)",
+      "Frequent rain or overhead irrigation",
+      "Low nitrogen or drought stress"
+    ],
+    "spread": "Wind and rain splash spread conidia; debris and volunteers overwinter the fungus.",
+    "preventive_measures": [
+      "Rotate 2-3 years away from tomato, potato and other solanaceous crops",
+      "Mulch and stake plants for airflow",
+      "Avoid overhead irrigation",
+      "Remove lower infected leaves"
+    ],
+    "organic_treatment": [
+      "Copper-based or Bacillus subtilis sprays early in the epidemic",
+      "Neem oil as a supporting treatment",
+      "Compost tea and healthy soil management"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [
+        "chlorothalonil",
+        "mancozeb",
+        "azoxystrobin",
+        "difenoconazole"
+      ],
+      "safety_note": "Follow the label, wear protective equipment, respect the pre-harvest interval and rotate modes of action to prevent resistance."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with cereals or legumes.",
+      "spacing": "60-90 cm between plants with staking.",
+      "irrigation": "Drip irrigation at the base, early in the day.",
+      "resistant_varieties": [
+        "Mountain Magic",
+        "Iron Lady",
+        "Defiant"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Spots reach the upper canopy before fruit set",
+      "Defoliation exceeds 30%",
+      "You need a local fungicide rotation plan"
+    ],
+    "category": "Vegetable",
+    "image_urls": [
+      "/library-images/tomato_early_blight_1.jpg",
+      "/library-images/tomato_early_blight_2.jpg"
+    ]
+  },
+  {
+    "id": "tomato_late_blight",
+    "class_name": "Tomato___Late_blight",
+    "crop": "Tomato",
+    "disease": "Late blight",
+    "pathogen": "Phytophthora infestans (oomycete)",
+    "scientific_name": "Phytophthora infestans",
+    "type": "fungal",
+    "severity": {
+      "level": "high",
+      "impact": "Can destroy a field within a week under cool wet conditions."
+    },
+    "symptoms": [
+      "Large irregular greasy grey-green water-soaked patches",
+      "White-grey fuzzy mould on the underside in humid weather",
+      "Rapid wilting and collapse of shoots",
+      "Firm brown rot on green fruit"
+    ],
+    "causes": [
+      "Infection by Phytophthora infestans",
+      "Infected transplants, cull piles and volunteers",
+      "Cool wet weather"
+    ],
+    "favourable_conditions": [
+      "Temperatures of 15-22 C",
+      "Fog, rain and long leaf wetness",
+      "Dense canopy"
+    ],
+    "spread": "Wind-borne sporangia and rain splash move the pathogen between plants very quickly.",
+    "preventive_measures": [
+      "Use certified transplants and resistant varieties",
+      "Destroy cull piles and volunteer tomatoes/potatoes",
+      "Stake and prune for airflow",
+      "Scout daily in cool wet weather"
+    ],
+    "organic_treatment": [
+      "Copper hydroxide early and repeatedly per label",
+      "Remove and destroy infected plants immediately (do not compost)",
+      "Keep fruit off the soil with mulch"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [
+        "chlorothalonil",
+        "mancozeb",
+        "mefenoxam",
+        "cymoxanil"
+      ],
+      "safety_note": "Treat urgently and according to the label. Wear full protective equipment, respect the pre-harvest interval and alternate modes of action."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years away from solanaceous crops.",
+      "spacing": "60-90 cm with staking and pruning.",
+      "irrigation": "Drip irrigation; never wet foliage in the evening.",
+      "resistant_varieties": [
+        "Mountain Magic",
+        "Iron Lady",
+        "Legacy (partial resistance)"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Water-soaked lesions with white mould appear",
+      "The disease spreads to several plants per day",
+      "Regional late-blight warnings are active"
+    ],
+    "category": "Vegetable",
+    "image_urls": [
+      "/library-images/tomato_late_blight_1.jpg",
+      "/library-images/tomato_late_blight_2.jpg"
+    ]
+  },
+  {
+    "id": "tomato_healthy",
+    "class_name": "Tomato___healthy",
+    "crop": "Tomato",
+    "disease": "Healthy",
+    "pathogen": "None",
+    "scientific_name": null,
+    "type": "healthy",
+    "severity": {
+      "level": "healthy",
+      "impact": "No disease detected."
+    },
+    "symptoms": [
+      "Uniform green leaves",
+      "No spots, curling or wilting"
+    ],
+    "causes": [
+      "No disease detected"
+    ],
+    "favourable_conditions": [
+      "Good airflow, balanced nutrition and consistent watering"
+    ],
+    "spread": "Not applicable.",
+    "preventive_measures": [
+      "Rotate crops",
+      "Mulch and stake",
+      "Water at the base",
+      "Scout weekly"
+    ],
+    "organic_treatment": [
+      "No treatment needed; maintain compost and mulch"
+    ],
+    "chemical_treatment": {
+      "active_ingredients": [],
+      "safety_note": "No chemical treatment is needed for a healthy leaf."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with non-solanaceous crops.",
+      "spacing": "60-90 cm with staking.",
+      "irrigation": "Drip irrigation at the base.",
+      "resistant_varieties": [
+        "Mountain Magic",
+        "Iron Lady"
+      ]
+    },
+    "consult_agricultural_officer_when": [
+      "Spots, wilting or yellowing appear and spread"
+    ],
+    "category": "Vegetable",
+    "image_urls": [
+      "/library-images/tomato_healthy_1.jpg",
+      "/library-images/tomato_healthy_2.jpg"
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+backend/smart_agri.db
+backend/storage/
+backend/.env
+backend/.coverage
+
+# ML artifacts and data
+ml/data/raw/
+ml/data/dataset/
+ml/outputs/*.keras
+ml/outputs/*.log
+ml/outputs/evaluation/
+# keep the exported model small enough for the repo? remove the next line to ignore exports too
+# ml/outputs/export/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.env
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

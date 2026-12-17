@@ -1,0 +1,86 @@
+[
+  {
+    "id": "rose_black_spot",
+    "class_name": "Rose___Black_spot",
+    "crop": "Rose",
+    "disease": "Black spot",
+    "pathogen": "Diplocarpon rosae (fungus)",
+    "scientific_name": "Diplocarpon rosae",
+    "type": "fungal",
+    "category": "Flower",
+    "severity": {"level": "moderate", "impact": "Defoliation weakens bushes and reduces flowering."},
+    "symptoms": ["Black spots with fringed edges on leaves", "Yellowing around spots", "Premature leaf drop"],
+    "causes": ["Fungal spores", "Wet foliage", "Dense bushes"],
+    "favourable_conditions": ["Warm humid weather", "Overhead watering", "Poor airflow"],
+    "spread": "Splash and wind spread spores; fallen leaves carry the fungus over the season.",
+    "preventive_measures": ["Water at the base", "Remove fallen leaves", "Prune for airflow", "Avoid wetting leaves in the evening"],
+    "organic_treatment": ["Sulfur spray", "Neem oil", "Sanitation pruning"],
+    "chemical_treatment": {
+      "active_ingredients": ["tebuconazole", "chlorothalonil"],
+      "safety_note": "Follow the label, wear protection and respect the pre-harvest interval; roses near vegetables need care."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to roses; replace mulch yearly.",
+      "spacing": "45-60 cm between bushes.",
+      "irrigation": "Drip or base watering in the morning.",
+      "resistant_varieties": ["Black-spot-resistant rose varieties for your climate"]
+    },
+    "consult_agricultural_officer_when": ["Most leaves drop each season", "Spots appear on new growth", "You need a resistance-management plan"]
+  },
+  {
+    "id": "chrysanthemum_white_rust",
+    "class_name": "Chrysanthemum___White_rust",
+    "crop": "Chrysanthemum",
+    "disease": "White rust",
+    "pathogen": "Puccinia horiana (fungus)",
+    "scientific_name": "Puccinia horiana",
+    "type": "fungal",
+    "category": "Flower",
+    "severity": {"level": "high", "impact": "Can devastate greenhouse chrysanthemums within weeks."},
+    "symptoms": ["Pale yellow spots on the upper leaf surface", "White waxy pustules underneath", "Leaf necrosis and distortion"],
+    "causes": ["Airborne rust spores", "Cool humid conditions", "Dense greenhouse planting"],
+    "favourable_conditions": ["Cool humid weather", "Leaf wetness", "Poor ventilation"],
+    "spread": "Wind-borne spores travel long distances; infected cuttings introduce the fungus.",
+    "preventive_measures": ["Use clean cuttings", "Ventilate and space plants", "Keep leaves dry", "Quarantine new stock"],
+    "organic_treatment": ["Sulfur sprays", "Remove infected leaves", "Improve ventilation"],
+    "chemical_treatment": {
+      "active_ingredients": ["azoxystrobin", "tebuconazole", "mancozeb"],
+      "safety_note": "Follow the label, wear protection, respect the pre-harvest interval and rotate actives."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Reset greenhouse beds and avoid continuous chrysanthemum.",
+      "spacing": "25-35 cm between plants.",
+      "irrigation": "Drip irrigation; keep foliage dry.",
+      "resistant_varieties": ["White-rust-tolerant chrysanthemum cultivars"]
+    },
+    "consult_agricultural_officer_when": ["White pustules spread rapidly", "Cuttings are infected", "You need a greenhouse spray rotation"]
+  },
+  {
+    "id": "jasmine_leaf_blight",
+    "class_name": "Jasmine___Leaf_blight",
+    "crop": "Jasmine",
+    "disease": "Leaf blight",
+    "pathogen": "Cercospora spp. (fungus)",
+    "scientific_name": "Cercospora jasminicola",
+    "type": "fungal",
+    "category": "Flower",
+    "severity": {"level": "moderate", "impact": "Reduces flowering and flower quality in wet seasons."},
+    "symptoms": ["Brown circular spots with yellow halos", "Leaf drying and drop", "Reduced flowering"],
+    "causes": ["Fungal spores", "Humid weather", "Dense vines"],
+    "favourable_conditions": ["Warm humid weather", "Overhead watering", "Dense unpruned growth"],
+    "spread": "Splash and wind spread spores; infected debris carries them over.",
+    "preventive_measures": ["Prune for airflow", "Base watering", "Remove debris"],
+    "organic_treatment": ["Neem oil", "Copper-based spray early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "copper oxychloride"],
+      "safety_note": "Follow the label, wear protection and respect the harvest interval for flowers."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rejuvenate jasmine plots every few years.",
+      "spacing": "1-1.5 m between plants.",
+      "irrigation": "Morning base watering.",
+      "resistant_varieties": ["Blight-tolerant jasmine varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Leaves drop heavily after rain", "Flowering stops", "You need a seasonal spray plan"]
+  }
+]

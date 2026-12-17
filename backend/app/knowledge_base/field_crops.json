@@ -1,0 +1,198 @@
+[
+  {
+    "id": "rice_blast",
+    "class_name": "Rice___Blast",
+    "crop": "Rice",
+    "disease": "Rice blast",
+    "pathogen": "Magnaporthe oryzae (fungus)",
+    "scientific_name": "Magnaporthe oryzae",
+    "type": "fungal",
+    "category": "Cereal",
+    "severity": {"level": "high", "impact": "Can destroy seedlings and panicles; 30-50% yield loss in severe epidemics."},
+    "symptoms": ["Spindle-shaped grey lesions with brown margins on leaves", "Neck rot causing dead panicles (neck blast)", "Seedling wilt and leaf drying"],
+    "causes": ["Airborne blast spores", "Excess nitrogen and susceptible varieties", "Infected seed and straw"],
+    "favourable_conditions": ["25-28 C with high humidity", "Dew or prolonged leaf wetness", "Heavy nitrogen application"],
+    "spread": "Wind-borne conidia spread from lesions; infected seed and crop residue carry the fungus between seasons.",
+    "preventive_measures": ["Grow blast-resistant varieties", "Apply nitrogen in splits, not excess", "Treat seed and remove stubble", "Avoid dense transplanting"],
+    "organic_treatment": ["Trichoderma seed and soil treatment", "Silicon amendments to strengthen leaves", "Avoid evening irrigation that prolongs dew"],
+    "chemical_treatment": {
+      "active_ingredients": ["tricyclazole", "isoprothiolane", "azoxystrobin"],
+      "safety_note": "Follow the label, wear protective equipment, respect the pre-harvest interval and rotate modes of action."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with pulses or other non-host crops for one season.",
+      "spacing": "20-25 cm between hills with adequate airflow.",
+      "irrigation": "Alternate wetting and drying; avoid continuous flooding in blast-prone fields.",
+      "resistant_varieties": ["Blast-resistant varieties recommended for your region"]
+    },
+    "consult_agricultural_officer_when": ["Neck blast appears before flowering", "Lesions spread to panicles", "You need a region-specific fungicide schedule"]
+  },
+  {
+    "id": "rice_bacterial_leaf_blight",
+    "class_name": "Rice___Bacterial_leaf_blight",
+    "crop": "Rice",
+    "disease": "Bacterial leaf blight",
+    "pathogen": "Xanthomonas oryzae pv. oryzae (bacterium)",
+    "scientific_name": "Xanthomonas oryzae pv. oryzae",
+    "type": "bacterial",
+    "category": "Cereal",
+    "severity": {"level": "high", "impact": "Kills seedlings (kresek) and reduces grain filling; 20-30% loss is common."},
+    "symptoms": ["Water-soaked yellow-white lesions along leaf margins", "Leaves drying from the tip", "Seedling wilting (kresek)"],
+    "causes": ["Contaminated seed and straw", "Irrigation water spreading the bacterium", "High nitrogen and injured leaves"],
+    "favourable_conditions": ["25-30 C with heavy rain", "High nitrogen", "Wind-driven rain and leaf clipping"],
+    "spread": "Irrigation water, rain splash, plant debris and seed carry the bacterium; leaf wounds let it enter.",
+    "preventive_measures": ["Use clean seed", "Avoid clipping seedling tips at transplanting", "Balanced nitrogen", "Drain fields when symptoms appear"],
+    "organic_treatment": ["Copper-based products allowed by your certification", "Remove severely infected leaves", "Drain the field to reduce spread"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper hydroxide", "copper oxychloride"],
+      "safety_note": "Bactericides only suppress disease. Follow the label, avoid overuse of copper and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with legumes for one season.",
+      "spacing": "Wider spacing reduces humidity in the canopy.",
+      "irrigation": "Separate irrigation channels for infected fields.",
+      "resistant_varieties": ["Varieties with BLB resistance for your region"]
+    },
+    "consult_agricultural_officer_when": ["Whole seedlings wilt", "Lesions reach the flag leaf", "You need a local bactericide recommendation"]
+  },
+  {
+    "id": "wheat_yellow_rust",
+    "class_name": "Wheat___Yellow_rust",
+    "crop": "Wheat",
+    "disease": "Yellow (stripe) rust",
+    "pathogen": "Puccinia striiformis (fungus)",
+    "scientific_name": "Puccinia striiformis",
+    "type": "fungal",
+    "category": "Cereal",
+    "severity": {"level": "high", "impact": "Early infection can cut yield by 40-70%."},
+    "symptoms": ["Bright yellow-orange pustules arranged in stripes", "Yellow powder on leaves", "Premature drying of leaves"],
+    "causes": ["Wind-borne rust spores", "Susceptible varieties", "Cool moist weather"],
+    "favourable_conditions": ["10-18 C with dew", "High humidity and late nitrogen", "Dense crop canopy"],
+    "spread": "Urediniospores travel long distances on wind and infect new crops under cool, moist conditions.",
+    "preventive_measures": ["Sow resistant or rust-tolerant varieties", "Avoid late nitrogen", "Timely sowing", "Remove volunteer wheat"],
+    "organic_treatment": ["Resistant varieties are the main defence", "Sulfur-based products early if permitted", "Avoid dense stands"],
+    "chemical_treatment": {
+      "active_ingredients": ["propiconazole", "tebuconazole", "azoxystrobin"],
+      "safety_note": "Spray at first pustules. Follow the label, wear protection, respect the pre-harvest interval and rotate actives."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with legumes or oilseeds.",
+      "spacing": "Recommended seed rate for good airflow.",
+      "irrigation": "Avoid late evening irrigation during rust season.",
+      "resistant_varieties": ["Rust-resistant wheat varieties recommended for your zone"]
+    },
+    "consult_agricultural_officer_when": ["Pustules appear before tillering", "Rust covers upper leaves", "Regional rust warnings are issued"]
+  },
+  {
+    "id": "soybean_rust",
+    "class_name": "Soybean___Rust",
+    "crop": "Soybean",
+    "disease": "Soybean rust",
+    "pathogen": "Phakopsora pachyrhizi (fungus)",
+    "scientific_name": "Phakopsora pachyrhizi",
+    "type": "fungal",
+    "category": "Oilseed",
+    "severity": {"level": "high", "impact": "Rapid defoliation can reduce yield by 30-80%."},
+    "symptoms": ["Small tan-brown lesions on the underside of leaves", "Powdery spore masses in lesions", "Premature defoliation"],
+    "causes": ["Airborne rust spores", "Susceptible varieties", "Extended leaf wetness"],
+    "favourable_conditions": ["15-28 C", "6-12 hours of leaf wetness", "Dense canopy"],
+    "spread": "Wind carries spores over long distances; volunteer soybeans and alternate hosts maintain the fungus.",
+    "preventive_measures": ["Early sowing with resistant varieties", "Avoid dense populations", "Monitor lower canopy weekly"],
+    "organic_treatment": ["Sulfur-based products early", "Resistant varieties", "Improve airflow by spacing"],
+    "chemical_treatment": {
+      "active_ingredients": ["azoxystrobin", "tebuconazole", "pyraclostrobin"],
+      "safety_note": "Follow the label, respect the pre-harvest interval, and rotate modes of action to prevent resistance."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with cereals for one season.",
+      "spacing": "Recommended plant population for good airflow.",
+      "irrigation": "Water early in the day; avoid prolonging leaf wetness.",
+      "resistant_varieties": ["Rust-tolerant soybean varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Lesions reach the upper canopy", "Defoliation starts before pod fill", "You need a spray-threshold recommendation"]
+  },
+  {
+    "id": "cotton_leaf_curl",
+    "class_name": "Cotton___Leaf_curl",
+    "crop": "Cotton",
+    "disease": "Cotton leaf curl",
+    "pathogen": "Cotton leaf curl virus (whitefly-transmitted)",
+    "scientific_name": "Cotton leaf curl Multan virus",
+    "type": "viral",
+    "category": "Fibre crop",
+    "severity": {"level": "high", "impact": "Stunts plants and reduces boll number; severe fields are unprofitable."},
+    "symptoms": ["Upward leaf curling and vein thickening", "Leaf-like enations on the underside", "Stunting and poor boll formation"],
+    "causes": ["Cotton leaf curl virus", "Whitefly vector", "Susceptible cultivars"],
+    "favourable_conditions": ["High whitefly populations", "Hot dry weather followed by humidity", "Continuous cotton"],
+    "spread": "Whiteflies (Bemisia tabaci) transmit the virus between plants; infected volunteers carry it over.",
+    "preventive_measures": ["Grow resistant/tolerant cultivars", "Monitor and manage whitefly", "Remove infected volunteers", "Avoid continuous cotton"],
+    "organic_treatment": ["Neem oil sprays for whitefly", "Yellow sticky traps", "Reflective mulch", "Rogue out infected plants"],
+    "chemical_treatment": {
+      "active_ingredients": ["flonicamid", "spiromesifen", "dinotefuran (vector control only)"],
+      "safety_note": "There is no chemical cure for the virus; products only reduce the vector. Follow the label, protect pollinators and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with non-host cereals or legumes.",
+      "spacing": "Recommended spacing to reduce whitefly build-up.",
+      "irrigation": "Balanced irrigation; avoid water stress.",
+      "resistant_varieties": ["CLCuV-tolerant Bt hybrids recommended for your zone"]
+    },
+    "consult_agricultural_officer_when": ["Curling appears in the first month", "More than 10% of plants show symptoms", "You need whitefly management advice"]
+  },
+  {
+    "id": "sugarcane_red_rot",
+    "class_name": "Sugarcane___Red_rot",
+    "crop": "Sugarcane",
+    "disease": "Red rot",
+    "pathogen": "Colletotrichum falcatum (fungus)",
+    "scientific_name": "Colletotrichum falcatum",
+    "type": "fungal",
+    "category": "Cash crop",
+    "severity": {"level": "high", "impact": "Destroys canes and ratoons; major epidemics have failed entire mills."},
+    "symptoms": ["Reddish internal discolouration of stalks", "Yellowing and wilting of leaves", "Sour or alcoholic smell from split cane"],
+    "causes": ["Infected setts and soil", "Waterlogging and cane injury", "Susceptible varieties"],
+    "favourable_conditions": ["Warm humid weather", "Waterlogged fields", "Continuous sugarcane"],
+    "spread": "Infected planting setts, soil, irrigation water and cane borer wounds spread the fungus.",
+    "preventive_measures": ["Use healthy certified setts", "Three-year break from sugarcane", "Avoid waterlogging", "Roguing infected clumps"],
+    "organic_treatment": ["Trichoderma sett treatment", "Hot-water sett treatment (50 C for 2 hours) where practical", "Improve drainage"],
+    "chemical_treatment": {
+      "active_ingredients": ["carbendazim"],
+      "safety_note": "Sett dip only. Follow the label, wear gloves and eye protection, and do not exceed recommended concentrations."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with pulses or rice.",
+      "spacing": "Wide-row planting in humid areas.",
+      "irrigation": "Raised beds and drains to avoid standing water.",
+      "resistant_varieties": ["Red-rot-resistant varieties recommended by your sugar mill"]
+    },
+    "consult_agricultural_officer_when": ["Wilting patches appear", "Internal redness is found in multiple clumps", "You need a resistant variety recommendation"]
+  },
+  {
+    "id": "groundnut_early_leaf_spot",
+    "class_name": "Groundnut___Early_leaf_spot",
+    "crop": "Groundnut",
+    "disease": "Early leaf spot",
+    "pathogen": "Cercospora arachidicola (fungus)",
+    "scientific_name": "Cercospora arachidicola",
+    "type": "fungal",
+    "category": "Oilseed",
+    "severity": {"level": "moderate", "impact": "Premature leaf loss reduces pod filling, often 10-30%."},
+    "symptoms": ["Dark brown circular spots with a yellow halo", "Spots mostly on upper leaf surface", "Premature defoliation"],
+    "causes": ["Infected debris and seed", "Humid weather", "Susceptible varieties"],
+    "favourable_conditions": ["20-30 C with high humidity", "Frequent rain or dew", "Continuous groundnut"],
+    "spread": "Wind and rain splash spread spores from infected debris and older lesions.",
+    "preventive_measures": ["Rotate with cereals", "Use certified seed", "Mulch to reduce splash"],
+    "organic_treatment": ["Copper-based sprays early", "Remove infected debris", "Resistant varieties"],
+    "chemical_treatment": {
+      "active_ingredients": ["chlorothalonil", "tebuconazole", "mancozeb"],
+      "safety_note": "Follow the label, wear protection and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2 years with cereals or cotton.",
+      "spacing": "Recommended ridge spacing for airflow.",
+      "irrigation": "Light morning irrigation; avoid late evening watering.",
+      "resistant_varieties": ["Leaf-spot-resistant groundnut varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Lesions reach the upper canopy before pegging", "Defoliation exceeds 25%", "You need a spray schedule"]
+  }
+]

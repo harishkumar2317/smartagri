@@ -1,0 +1,394 @@
+[
+  {
+    "id": "banana_panama",
+    "class_name": "Banana___Panama_disease",
+    "crop": "Banana",
+    "disease": "Panama disease (Fusarium wilt)",
+    "pathogen": "Fusarium oxysporum f. sp. cubense (fungus)",
+    "scientific_name": "Fusarium oxysporum f. sp. cubense",
+    "type": "fungal",
+    "category": "Fruit",
+    "severity": {"level": "critical", "impact": "Soil-borne and incurable; infected plantations must be abandoned. TR4 threatens global banana production."},
+    "symptoms": ["Yellowing of older leaves starting at the margins", "Splitting of the pseudostem", "Brown vascular discolouration inside the stem"],
+    "causes": ["Fusarium oxysporum f. sp. cubense in soil", "Infected suckers and planting material", "Continuous banana planting"],
+    "favourable_conditions": ["Warm soil and high humidity", "Waterlogging and poor drainage", "Continuous banana cropping"],
+    "spread": "Infected suckers, soil on boots and tools, and irrigation water move the fungus; it survives in soil for decades.",
+    "preventive_measures": ["Use tissue-culture plantlets certified disease-free", "Quarantine affected blocks", "Disinfect tools and boots", "Grow resistant varieties where possible"],
+    "organic_treatment": ["Remove and destroy infected plants", "Add mature compost to support suppressive soil", "Avoid moving soil from affected blocks"],
+    "chemical_treatment": {
+      "active_ingredients": [],
+      "safety_note": "No chemical treatment cures Fusarium wilt. Fungicides can slow spread but are not a solution; focus on sanitation and resistant varieties."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Leave affected land fallow or plant non-host crops such as grasses for several years.",
+      "spacing": "2-3 m between plants for airflow.",
+      "irrigation": "Drip irrigation with good drainage; never move water from infected blocks.",
+      "resistant_varieties": ["Resistant/tolerant cultivars for your region (Cavendish is susceptible to TR4)"]
+    },
+    "consult_agricultural_officer_when": ["Wilting spreads between mats", "You suspect tropical race 4 (TR4)", "You are replanting an affected field"]
+  },
+  {
+    "id": "banana_black_sigatoka",
+    "class_name": "Banana___Black_sigatoka",
+    "crop": "Banana",
+    "disease": "Black sigatoka",
+    "pathogen": "Pseudocercospora fijiensis (fungus)",
+    "scientific_name": "Pseudocercospora fijiensis",
+    "type": "fungal",
+    "category": "Fruit",
+    "severity": {"level": "high", "impact": "Premature leaf death reduces bunch weight by 30-50%."},
+    "symptoms": ["Small dark streaks on the underside of leaves", "Streaks widen into black lesions with grey centres", "Large areas of leaf death"],
+    "causes": ["Airborne spores", "Dense plantation", "Susceptible varieties"],
+    "favourable_conditions": ["High humidity and frequent rain", "Dense canopies", "Warm temperatures"],
+    "spread": "Wind and rain spread spores; infected leaf debris is the main source.",
+    "preventive_measures": ["Remove old infected leaves", "Improve spacing and drainage", "Use resistant varieties"],
+    "organic_treatment": ["Deleaf regularly and compost healthy material away from the plantation", "Neem or biofungicide sprays as support", "Maintain potassium nutrition"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "propiconazole", "azoxystrobin"],
+      "safety_note": "Follow the label, wear protection, respect the pre-harvest interval and rotate modes of action."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a perennial; manage the plantation floor and leaf debris.",
+      "spacing": "2-3 m with windbreaks.",
+      "irrigation": "Drip irrigation; keep leaves dry.",
+      "resistant_varieties": ["Sigatoka-resistant cultivars for your region"]
+    },
+    "consult_agricultural_officer_when": ["More than a quarter of leaves are infected", "Bunch weight is declining", "You need a spray programme"]
+  },
+  {
+    "id": "mango_anthracnose",
+    "class_name": "Mango___Anthracnose",
+    "crop": "Mango",
+    "disease": "Anthracnose",
+    "pathogen": "Colletotrichum gloeosporioides (fungus)",
+    "scientific_name": "Colletotrichum gloeosporioides",
+    "type": "fungal",
+    "category": "Fruit",
+    "severity": {"level": "moderate", "impact": "Blossom blight and post-harvest fruit rot can spoil most of the crop."},
+    "symptoms": ["Black spots on leaves and panicles", "Blossom drop", "Sunken dark rot on fruit"],
+    "causes": ["Wet weather during flowering", "Infected twigs and old leaves", "Wounds on fruit"],
+    "favourable_conditions": ["Warm, wet weather", "High humidity during flowering", "Dense canopy"],
+    "spread": "Rain splash spreads conidia from dead twigs, leaves and mummified fruit.",
+    "preventive_measures": ["Prune dead twigs and open the canopy", "Remove mummified fruit", "Avoid overhead irrigation"],
+    "organic_treatment": ["Neem oil or copper sprays at flowering per label", "Sanitation pruning", "Hot-water fruit dip after harvest where appropriate"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper oxychloride", "carbendazim", "mancozeb"],
+      "safety_note": "Follow the label, respect the pre-harvest interval, and rotate actives to avoid resistance."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a perennial orchard; remove old debris.",
+      "spacing": "8-10 m between trees with pruning.",
+      "irrigation": "Drip irrigation; avoid wetting flowers and fruit.",
+      "resistant_varieties": ["Anthracnose-tolerant mango cultivars for your region"]
+    },
+    "consult_agricultural_officer_when": ["Blossoms blacken and drop", "Fruit rot appears at harvest", "You need a flowering-stage spray plan"]
+  },
+  {
+    "id": "mango_powdery_mildew",
+    "class_name": "Mango___Powdery_mildew",
+    "crop": "Mango",
+    "disease": "Powdery mildew",
+    "pathogen": "Oidium mangiferae (fungus)",
+    "scientific_name": "Oidium mangiferae",
+    "type": "fungal",
+    "category": "Fruit",
+    "severity": {"level": "moderate", "impact": "Severe flower drop can remove most of the season's yield."},
+    "symptoms": ["White powdery growth on panicles and young leaves", "Curling young leaves", "Flower and fruit drop"],
+    "causes": ["Airborne mildew spores", "Susceptible varieties", "Humid nights with warm days"],
+    "favourable_conditions": ["Cool dry nights followed by warm days", "Wind", "Dense flowering canopy"],
+    "spread": "Wind disperses conidia which germinate on flowers and young tissue at high humidity.",
+    "preventive_measures": ["Prune for airflow", "Avoid excessive nitrogen", "Monitor at flowering"],
+    "organic_treatment": ["Sulfur-based products at flowering per label", "Potassium bicarbonate sprays", "Milk-water spray as a light option"],
+    "chemical_treatment": {
+      "active_ingredients": ["sulfur", "triadimefon", "hexaconazole"],
+      "safety_note": "Do not spray sulfur in hot midday sun. Follow the label, wear protection and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a perennial orchard.",
+      "spacing": "8-10 m with pruning.",
+      "irrigation": "Drip irrigation; avoid evening overhead watering.",
+      "resistant_varieties": ["Powdery-mildew-tolerant mango cultivars"]
+    },
+    "consult_agricultural_officer_when": ["Flowers are heavily coated in white powder", "Young fruit drop in large numbers", "You need a flowering-stage schedule"]
+  },
+  {
+    "id": "citrus_canker",
+    "class_name": "Citrus___Canker",
+    "crop": "Citrus",
+    "disease": "Citrus canker",
+    "pathogen": "Xanthomonas citri subsp. citri (bacterium)",
+    "scientific_name": "Xanthomonas citri subsp. citri",
+    "type": "bacterial",
+    "category": "Fruit",
+    "severity": {"level": "high", "impact": "Reduces fruit quality and marketability; severe epidemics cause heavy defoliation."},
+    "symptoms": ["Raised corky brown lesions with yellow halos on leaves and fruit", "Defoliation and twig dieback", "Scabby fruit"],
+    "causes": ["Xanthomonas citri", "Wind-driven rain and wounds", "Leaf miner damage"],
+    "favourable_conditions": ["Warm humid weather", "Wind-driven rain", "Leaf miner infestation"],
+    "spread": "Rain splash, contaminated tools, infected nursery stock and leaf miner wounds spread the bacterium.",
+    "preventive_measures": ["Use certified disease-free nursery stock", "Windbreaks", "Disinfect pruning tools", "Control leaf miners"],
+    "organic_treatment": ["Copper sprays allowed by your certification", "Prune and destroy infected branches", "Windbreaks and tool hygiene"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper hydroxide", "copper oxychloride", "streptomycin (where registered)"],
+      "safety_note": "Copper can be phytotoxic to young citrus; follow the label, wear protection and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a perennial; keep the orchard floor clean.",
+      "spacing": "5-7 m between trees.",
+      "irrigation": "Drip irrigation; avoid wetting foliage.",
+      "resistant_varieties": ["Canker-tolerant citrus types such as some mandarins"]
+    },
+    "consult_agricultural_officer_when": ["Lesions appear on many trees", "Fruit is unmarketable", "You are replanting or quarantining a block"]
+  },
+  {
+    "id": "papaya_ringspot",
+    "class_name": "Papaya___Ringspot",
+    "crop": "Papaya",
+    "disease": "Papaya ringspot",
+    "pathogen": "Papaya ringspot virus (aphid-transmitted)",
+    "scientific_name": "Papaya ringspot virus",
+    "type": "viral",
+    "category": "Fruit",
+    "severity": {"level": "critical", "impact": "Infected trees cannot be cured and often produce no edible fruit."},
+    "symptoms": ["Yellow mottling and ring spots on leaves", "Narrow filiform leaves", "Water-soaked rings on fruit"],
+    "causes": ["Papaya ringspot virus", "Aphid vectors", "Infected nearby trees"],
+    "favourable_conditions": ["High aphid populations", "Dense neighbouring plantings", "Continuous papaya culture"],
+    "spread": "Aphids transmit the virus in seconds while probing plants; infected seedlings and nearby trees are sources.",
+    "preventive_measures": ["Use tolerant/resistant varieties", "Remove infected trees immediately", "Isolate new plantings", "Control aphids"],
+    "organic_treatment": ["Neem oil for aphid suppression", "Reflective mulch", "Roguing infected trees", "Border crops"],
+    "chemical_treatment": {
+      "active_ingredients": ["imidacloprid (vector management only)"],
+      "safety_note": "No chemical cures the virus. Pesticides only target aphids; follow the label, protect pollinators and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Avoid planting next to old papaya; rest the site.",
+      "spacing": "2-3 m with windbreaks.",
+      "irrigation": "Drip irrigation.",
+      "resistant_varieties": ["PRSV-tolerant transgenic or conventionally tolerant varieties where legally available"]
+    },
+    "consult_agricultural_officer_when": ["Mottling appears in young plants", "Fruit shows rings", "You are choosing resistant varieties"]
+  },
+  {
+    "id": "guava_wilt",
+    "class_name": "Guava___Wilt",
+    "crop": "Guava",
+    "disease": "Guava wilt",
+    "pathogen": "Fusarium oxysporum f. sp. psidii (fungus)",
+    "scientific_name": "Fusarium oxysporum f. sp. psidii",
+    "type": "fungal",
+    "category": "Fruit",
+    "severity": {"level": "high", "impact": "Trees die within months to a few years; orchards can be lost."},
+    "symptoms": ["Sudden wilting of leaves", "Yellowing and defoliation", "Root and collar discolouration"],
+    "causes": ["Soil-borne Fusarium", "Waterlogging and poor soil", "Continuous guava planting"],
+    "favourable_conditions": ["Warm wet soil", "Poor drainage", "Orchard age and continuous cropping"],
+    "spread": "Infected roots and soil, saplings and irrigation water move the fungus.",
+    "preventive_measures": ["Plant healthy saplings", "Ensure drainage", "Avoid replanting guava on affected land"],
+    "organic_treatment": ["Trichoderma and neem cake soil application", "Solarisation", "Remove dead trees and roots"],
+    "chemical_treatment": {
+      "active_ingredients": ["carbendazim (soil drench)"],
+      "safety_note": "Soil fungicides give partial control only. Follow the label, wear protection and avoid contaminating water sources."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Plant non-host crops before replanting guava.",
+      "spacing": "5-6 m between trees.",
+      "irrigation": "Drip irrigation on raised beds.",
+      "resistant_varieties": ["Wilt-resistant guava rootstocks or cultivars for your region"]
+    },
+    "consult_agricultural_officer_when": ["Several trees wilt in one season", "Root decay is visible", "You plan to replant the orchard"]
+  },
+  {
+    "id": "strawberry_gray_mold",
+    "class_name": "Strawberry___Gray_mold",
+    "crop": "Strawberry",
+    "disease": "Gray mold",
+    "pathogen": "Botrytis cinerea (fungus)",
+    "scientific_name": "Botrytis cinerea",
+    "type": "fungal",
+    "category": "Fruit",
+    "severity": {"level": "moderate", "impact": "Spoils fruit in the field and after harvest; losses can be heavy in wet weather."},
+    "symptoms": ["Soft brown rot on fruit", "Grey fuzzy mould on berries and leaves", "Flower blight"],
+    "causes": ["Botrytis spores", "Wet foliage and dense planting", "Overripe or damaged fruit"],
+    "favourable_conditions": ["Cool humid weather", "Dense canopy with poor airflow", "Overhead irrigation"],
+    "spread": "Airborne spores colonise flowers and wounds; infected debris carries the fungus over.",
+    "preventive_measures": ["Drip irrigation", "Straw mulch to keep fruit off soil", "Remove infected fruit promptly", "Good spacing and ventilation"],
+    "organic_treatment": ["Bacillus subtilis products", "Essential-oil sprays per label", "Sanitation and mulching"],
+    "chemical_treatment": {
+      "active_ingredients": ["captan", "fenhexamid", "cyprodinil"],
+      "safety_note": "Follow the label, respect the pre-harvest interval, and rotate actives because Botrytis develops resistance quickly."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with cereals or legumes for 2 years.",
+      "spacing": "25-35 cm between plants with raised beds.",
+      "irrigation": "Drip under mulch only.",
+      "resistant_varieties": ["Gray-mold-tolerant strawberry cultivars"]
+    },
+    "consult_agricultural_officer_when": ["Fruit rot spreads after rain", "You need a resistance-management plan", "Market rejection is occurring"]
+  },
+  {
+    "id": "onion_purple_blotch",
+    "class_name": "Onion___Purple_blotch",
+    "crop": "Onion",
+    "disease": "Purple blotch",
+    "pathogen": "Alternaria porri (fungus)",
+    "scientific_name": "Alternaria porri",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "moderate", "impact": "Reduces bulb size and storage quality; 20-50% loss in humid seasons."},
+    "symptoms": ["Purple-brown lesions with a yellow halo", "Leaf tip drying and collapse", "Bulb neck rot"],
+    "causes": ["Alternaria spores", "Infected debris", "Excess nitrogen"],
+    "favourable_conditions": ["Warm humid weather with dew", "Dense planting", "Excess nitrogen"],
+    "spread": "Wind and rain splash spread conidia from crop debris and lesions.",
+    "preventive_measures": ["Rotate with non-allium crops", "Use clean seed and sets", "Balanced nitrogen", "Remove debris"],
+    "organic_treatment": ["Neem oil", "Copper-based products early", "Wider spacing and good airflow"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "azoxystrobin", "difenoconazole"],
+      "safety_note": "Follow the label, wear protection, respect the pre-harvest interval and rotate actives."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years away from onion and garlic.",
+      "spacing": "10-15 cm between plants.",
+      "irrigation": "Drip or furrow; avoid overhead watering.",
+      "resistant_varieties": ["Purple-blotch-tolerant onion varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Lesions appear on most leaves", "Bulk is small at harvest", "Storage rot is high"]
+  },
+  {
+    "id": "garlic_rust",
+    "class_name": "Garlic___Rust",
+    "crop": "Garlic",
+    "disease": "Garlic rust",
+    "pathogen": "Puccinia allii (fungus)",
+    "scientific_name": "Puccinia allii",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "moderate", "impact": "Reduces bulb size and market quality under cool humid conditions."},
+    "symptoms": ["Orange-brown pustules on leaves", "Leaf yellowing and drying", "Powder on hands when brushing leaves"],
+    "causes": ["Airborne rust spores", "Cool moist weather", "Susceptible local lines"],
+    "favourable_conditions": ["15-22 C with dew", "High humidity", "Dense planting"],
+    "spread": "Wind-borne spores spread rapidly between plants and nearby fields.",
+    "preventive_measures": ["Use clean planting cloves", "Rotate crops", "Avoid dense planting", "Balanced nutrition"],
+    "organic_treatment": ["Sulfur sprays early per label", "Remove heavily infected leaves", "Improve airflow"],
+    "chemical_treatment": {
+      "active_ingredients": ["azoxystrobin", "mancozeb", "tebuconazole"],
+      "safety_note": "Follow the label, wear protection, respect the pre-harvest interval and rotate actives."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years away from garlic and onion.",
+      "spacing": "10-15 cm between plants.",
+      "irrigation": "Morning irrigation, no overhead watering.",
+      "resistant_varieties": ["Rust-tolerant garlic lines for your region"]
+    },
+    "consult_agricultural_officer_when": ["Pustules cover most leaves early in the season", "Bulb size is clearly reduced", "You need a local fungicide recommendation"]
+  },
+  {
+    "id": "chilli_anthracnose",
+    "class_name": "Chilli___Anthracnose",
+    "crop": "Chilli",
+    "disease": "Anthracnose (fruit rot)",
+    "pathogen": "Colletotrichum spp. (fungus)",
+    "scientific_name": "Colletotrichum capsici",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "high", "impact": "Rots fruit before and after harvest; can destroy much of a wet-season crop."},
+    "symptoms": ["Sunken dark lesions on fruit with black dots", "Circular leaf spots", "Fruit shrivelling"],
+    "causes": ["Seed-borne and debris-borne fungus", "Rain splash", "Humid weather"],
+    "favourable_conditions": ["High humidity and rain", "Warm temperatures", "Dense planting"],
+    "spread": "Rain splash, contaminated seed and equipment spread spores; infected fruit carry them to storage.",
+    "preventive_measures": ["Use treated, certified seed", "Rotate with cereals", "Avoid overhead irrigation", "Remove infected fruit"],
+    "organic_treatment": ["Trichoderma seed treatment", "Neem oil", "Remove and bury infected fruit"],
+    "chemical_treatment": {
+      "active_ingredients": ["carbendazim", "azoxystrobin", "copper oxychloride"],
+      "safety_note": "Follow the label, wear protection, respect the pre-harvest interval and rotate actives."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years away from chilli and other solanaceous crops.",
+      "spacing": "45-60 cm between plants.",
+      "irrigation": "Drip irrigation at the base.",
+      "resistant_varieties": ["Anthracnose-resistant chilli varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Fruit rot appears before ripening", "More than 10% of fruit are affected", "You need a seed-treatment plan"]
+  },
+  {
+    "id": "chilli_leaf_curl",
+    "class_name": "Chilli___Leaf_curl",
+    "crop": "Chilli",
+    "disease": "Chilli leaf curl",
+    "pathogen": "Chilli leaf curl virus (whitefly-transmitted)",
+    "scientific_name": "Chilli leaf curl virus",
+    "type": "viral",
+    "category": "Vegetable",
+    "severity": {"level": "high", "impact": "Stunts plants and stops fruit set; early infection means near-total loss."},
+    "symptoms": ["Upward curling and puckering of leaves", "Yellowing and stunting", "Few or no flowers"],
+    "causes": ["Chilli leaf curl virus", "Whitefly vector", "Infected transplants and volunteers"],
+    "favourable_conditions": ["High whitefly populations", "Warm dry weather", "Dense plantings"],
+    "spread": "Whiteflies transmit the virus between plants; infected seedlings spread it to new fields.",
+    "preventive_measures": ["Use virus-free seedlings", "Rogue infected plants early", "Manage whitefly", "Avoid continuous chilli"],
+    "organic_treatment": ["Neem oil for whitefly", "Yellow sticky traps", "Reflective mulch", "Border crops"],
+    "chemical_treatment": {
+      "active_ingredients": ["flonicamid", "spiromesifen", "dinotefuran (vector control only)"],
+      "safety_note": "No chemical cures the virus. Products only reduce whiteflies; follow the label and protect pollinators."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate with non-host cereals.",
+      "spacing": "45-60 cm with good airflow.",
+      "irrigation": "Balanced drip irrigation.",
+      "resistant_varieties": ["Leaf-curl-tolerant chilli varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Curling appears in seedlings", "Many plants are stunted", "You need whitefly management advice"]
+  },
+  {
+    "id": "cucumber_downy_mildew",
+    "class_name": "Cucumber___Downy_mildew",
+    "crop": "Cucumber",
+    "disease": "Downy mildew",
+    "pathogen": "Pseudoperonospora cubensis (oomycete)",
+    "scientific_name": "Pseudoperonospora cubensis",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "high", "impact": "Can kill the crop rapidly; losses of 40-60% are common."},
+    "symptoms": ["Angular yellow patches on the upper leaf surface", "Grey-violet fuzzy growth underneath", "Leaf drying and vine collapse"],
+    "causes": ["Airborne oomycete spores", "High humidity and dew", "Susceptible varieties"],
+    "favourable_conditions": ["Cool to moderate temperatures", "Prolonged leaf wetness", "Poor ventilation"],
+    "spread": "Wind spreads spores between fields; dew and leaf wetness are needed for infection.",
+    "preventive_measures": ["Resistant varieties", "Good trellising and airflow", "Drip irrigation", "Crop rotation"],
+    "organic_treatment": ["Copper-based sprays early", "Improve ventilation", "Remove infected leaves"],
+    "chemical_treatment": {
+      "active_ingredients": ["dimethomorph", "metalaxyl", "chlorothalonil"],
+      "safety_note": "Follow the label, wear protection, respect the pre-harvest interval and rotate modes of action to slow resistance."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2 years with non-cucurbit crops.",
+      "spacing": "Trellis with 60-90 cm between plants.",
+      "irrigation": "Drip only; never wet the leaves at night.",
+      "resistant_varieties": ["Downy-mildew-resistant cucumber hybrids"]
+    },
+    "consult_agricultural_officer_when": ["Patches spread within days", "Vines collapse early", "You need a resistance-management schedule"]
+  },
+  {
+    "id": "pumpkin_powdery_mildew",
+    "class_name": "Pumpkin___Powdery_mildew",
+    "crop": "Pumpkin",
+    "disease": "Powdery mildew",
+    "pathogen": "Podosphaera xanthii (fungus)",
+    "scientific_name": "Podosphaera xanthii",
+    "type": "fungal",
+    "category": "Vegetable",
+    "severity": {"level": "moderate", "impact": "Reduces photosynthesis and fruit size; often 10-30% loss."},
+    "symptoms": ["White powdery patches on leaves and stems", "Leaf yellowing and drying", "Smaller fruit"],
+    "causes": ["Airborne mildew spores", "Dense vines", "Humid nights with dry days"],
+    "favourable_conditions": ["Warm days and humid nights", "Poor airflow", "Dense canopy"],
+    "spread": "Wind disperses spores; they germinate on dry leaf surfaces at high humidity.",
+    "preventive_measures": ["Spacing and trellising", "Avoid excess nitrogen", "Resistant varieties"],
+    "organic_treatment": ["Sulfur sprays", "Potassium bicarbonate", "Milk-water sprays", "Prune dense foliage"],
+    "chemical_treatment": {
+      "active_ingredients": ["difenoconazole", "sulfur", "azoxystrobin"],
+      "safety_note": "Do not spray sulfur in hot sun. Follow the label, wear protection and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2 years with non-cucurbit crops.",
+      "spacing": "90-120 cm between hills.",
+      "irrigation": "Drip or furrow, morning only.",
+      "resistant_varieties": ["Powdery-mildew-tolerant pumpkin varieties"]
+    },
+    "consult_agricultural_officer_when": ["Powder covers most leaves before fruit set", "Fruit growth stops", "You need a spray schedule"]
+  }
+]

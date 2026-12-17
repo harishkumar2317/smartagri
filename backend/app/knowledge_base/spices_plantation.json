@@ -1,0 +1,198 @@
+[
+  {
+    "id": "tea_blister_blight",
+    "class_name": "Tea___Blister_blight",
+    "crop": "Tea",
+    "disease": "Blister blight",
+    "pathogen": "Exobasidium vexans (fungus)",
+    "scientific_name": "Exobasidium vexans",
+    "type": "fungal",
+    "category": "Plantation",
+    "severity": {"level": "high", "impact": "Attacks young leaves directly and can cost 20-50% of the crop in wet seasons."},
+    "symptoms": ["Small translucent spots that become pale blisters", "White powdery growth on the underside", "Shot-hole and leaf drop"],
+    "causes": ["Airborne basidiospores", "Susceptible young shoots", "Shaded, dense bushes"],
+    "favourable_conditions": ["Cool, misty and humid weather", "Shade and poor airflow", "Frequent rain"],
+    "spread": "Spores are released at night in humid conditions and infect tender shoots.",
+    "preventive_measures": ["Regulate shade and prune for airflow", "Avoid excessive nitrogen", "Use tolerant clones"],
+    "organic_treatment": ["Copper-based sprays early", "Prune and remove infected shoots", "Improve drainage and shade balance"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper oxychloride", "hexaconazole"],
+      "safety_note": "Respect the plucking interval on the label, wear protective equipment and rotate actives."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a perennial bush; manage pruning cycles.",
+      "spacing": "Recommended bush spacing with shade regulation.",
+      "irrigation": "Drainage is more important than extra water; avoid waterlogging.",
+      "resistant_varieties": ["Blister-blight-tolerant tea clones"]
+    },
+    "consult_agricultural_officer_when": ["Blisters appear on most young shoots", "Crop loss is visible after pruning", "You need a spray calendar"]
+  },
+  {
+    "id": "coffee_leaf_rust",
+    "class_name": "Coffee___Leaf_rust",
+    "crop": "Coffee",
+    "disease": "Coffee leaf rust",
+    "pathogen": "Hemileia vastatrix (fungus)",
+    "scientific_name": "Hemileia vastatrix",
+    "type": "fungal",
+    "category": "Plantation",
+    "severity": {"level": "high", "impact": "Heavy defoliation and yield loss; can reach 30-50% in susceptible varieties."},
+    "symptoms": ["Yellow-orange powdery spots on the leaf underside", "Yellow patches on the upper surface", "Defoliation and dieback"],
+    "causes": ["Airborne rust spores", "Susceptible varieties", "Humid shade conditions"],
+    "favourable_conditions": ["Warm, humid weather with rain", "Dense shade", "Susceptible cultivars"],
+    "spread": "Spores blow from infected leaves to new foliage; debris carries the fungus between seasons.",
+    "preventive_measures": ["Grow resistant varieties", "Regulate shade", "Balanced nutrition and pruning"],
+    "organic_treatment": ["Copper-based sprays", "Remove heavily infected leaves", "Improve air circulation"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper hydroxide", "triadimefon", "tebuconazole"],
+      "safety_note": "Follow the label, respect the pre-harvest interval and alternate modes of action."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a perennial plantation; manage shade trees.",
+      "spacing": "2-3 m with shade regulation.",
+      "irrigation": "Avoid water stress during berry development.",
+      "resistant_varieties": ["Rust-resistant cultivars such as hybrid Arabica lines for your region"]
+    },
+    "consult_agricultural_officer_when": ["Rust covers many leaves after flowering", "Defoliation is heavy", "You are choosing resistant cultivars"]
+  },
+  {
+    "id": "coconut_bud_rot",
+    "class_name": "Coconut___Bud_rot",
+    "crop": "Coconut",
+    "disease": "Bud rot",
+    "pathogen": "Phytophthora palmivora (oomycete)",
+    "scientific_name": "Phytophthora palmivora",
+    "type": "fungal",
+    "category": "Plantation",
+    "severity": {"level": "high", "impact": "Kills the palm when it reaches the bud."},
+    "symptoms": ["Yellowing of the youngest leaves", "Foul-smelling soft rot in the crown", "Spear leaf falling out easily"],
+    "causes": ["Palmivora spores in wet conditions", "Crown wounds", "Prolonged rain and poor drainage"],
+    "favourable_conditions": ["Continuous heavy rain and high humidity", "Wounded crowns", "Poorly drained soil"],
+    "spread": "Rain splash and wind-driven water carry spores into wounded buds.",
+    "preventive_measures": ["Good drainage", "Avoid crown injuries", "Remove infected palms promptly"],
+    "organic_treatment": ["Neem cake and compost", "Improve drainage", "Cut and burn infected tissue"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper hydroxide", "metalaxyl"],
+      "safety_note": "Crown drench only with label guidance; wear protective equipment and protect water bodies."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Intercrop with legume cover crops; do not replant immediately in the same pit.",
+      "spacing": "7-9 m between palms.",
+      "irrigation": "Ensure surface drainage during monsoon; coconut tolerates drought better than waterlogging.",
+      "resistant_varieties": ["Tolerant coconut hybrids for your region"]
+    },
+    "consult_agricultural_officer_when": ["The spear leaf turns yellow", "A foul smell comes from the crown", "Several palms are affected"]
+  },
+  {
+    "id": "black_pepper_quick_wilt",
+    "class_name": "Black_pepper___Quick_wilt",
+    "crop": "Black pepper",
+    "disease": "Quick wilt (foot rot)",
+    "pathogen": "Phytophthora capsici / P. tropicalis (oomycete)",
+    "scientific_name": "Phytophthora capsici",
+    "type": "fungal",
+    "category": "Spice",
+    "severity": {"level": "high", "impact": "Vines collapse within weeks; can wipe out a pepper garden in a wet year."},
+    "symptoms": ["Sudden wilting with hanging leaves", "Blackened collar and roots", "Leaf drop leaving bare vines"],
+    "causes": ["Soil-borne Phytophthora", "Waterlogging and heavy rain", "Contaminated soil and vines"],
+    "favourable_conditions": ["Heavy monsoon rain", "Poor drainage", "Warm humid soil"],
+    "spread": "Water, soil movement and infected planting material spread the pathogen.",
+    "preventive_measures": ["Plant on raised beds with drainage channels", "Use healthy vines", "Keep the collar dry and mulched", "Avoid moving soil between plots"],
+    "organic_treatment": ["Trichoderma and neem cake soil application", "Remove infected vines and soil", "Improve drainage urgently"],
+    "chemical_treatment": {
+      "active_ingredients": ["copper oxychloride", "metalaxyl-mancozeb"],
+      "safety_note": "Soil drench per label; wear protection, avoid contaminating water sources and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Rotate pepper with non-host crops on affected plots.",
+      "spacing": "2 m between vines with support trees.",
+      "irrigation": "Raised beds and drainage; never waterlog the collar.",
+      "resistant_varieties": ["Quick-wilt-tolerant pepper varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Several vines collapse together", "Blackening spreads at the collar", "You need a drench and drainage plan"]
+  },
+  {
+    "id": "turmeric_leaf_blotch",
+    "class_name": "Turmeric___Leaf_blotch",
+    "crop": "Turmeric",
+    "disease": "Leaf blotch",
+    "pathogen": "Taphrina maculans (fungus)",
+    "scientific_name": "Taphrina maculans",
+    "type": "fungal",
+    "category": "Spice",
+    "severity": {"level": "moderate", "impact": "Reduces rhizome size; severe blotch can cause 20-40% loss."},
+    "symptoms": ["Yellow to brown oval spots", "Leaf drying from the margins", "Smaller rhizomes"],
+    "causes": ["Infected rhizomes and debris", "Humid rainy weather", "Dense planting"],
+    "favourable_conditions": ["High humidity and rain", "Dense canopy", "Continuous turmeric cropping"],
+    "spread": "Rain splash and infected seed rhizomes spread the fungus.",
+    "preventive_measures": ["Use healthy seed rhizomes", "Rotate crops", "Wider spacing", "Remove debris"],
+    "organic_treatment": ["Neem oil", "Copper-based products early", "Sanitation"],
+    "chemical_treatment": {
+      "active_ingredients": ["mancozeb", "copper oxychloride"],
+      "safety_note": "Follow the label, wear protection and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "2-3 years with cereals or legumes.",
+      "spacing": "30-45 cm between ridges.",
+      "irrigation": "Furrow or drip; avoid prolonged leaf wetness.",
+      "resistant_varieties": ["Blotch-tolerant turmeric lines for your region"]
+    },
+    "consult_agricultural_officer_when": ["Most leaves show blotches", "Rhizome yield drops", "You need seed-rhizome treatment advice"]
+  },
+  {
+    "id": "ginger_soft_rot",
+    "class_name": "Ginger___Soft_rot",
+    "crop": "Ginger",
+    "disease": "Soft rot",
+    "pathogen": "Pythium myriotylum (oomycete)",
+    "scientific_name": "Pythium myriotylum",
+    "type": "fungal",
+    "category": "Spice",
+    "severity": {"level": "high", "impact": "Can destroy a whole crop in waterlogged fields."},
+    "symptoms": ["Yellowing and wilting of shoots", "Water-soaked soft rhizome with foul smell", "Collar rot and plant collapse"],
+    "causes": ["Soil-borne Pythium", "Waterlogging", "Infected seed rhizomes"],
+    "favourable_conditions": ["Heavy rain and waterlogging", "Warm humid soil", "Continuous ginger cropping"],
+    "spread": "Water, soil and infected rhizomes spread the oomycete; it survives in residues.",
+    "preventive_measures": ["Raised beds with good drainage", "Healthy seed rhizomes", "Rotate away from ginger for 3 years", "Avoid over-irrigation"],
+    "organic_treatment": ["Trichoderma seed and soil treatment", "Neem cake", "Solarisation of beds", "Immediate drainage"],
+    "chemical_treatment": {
+      "active_ingredients": ["metalaxyl-mancozeb", "copper oxychloride"],
+      "safety_note": "Drench per label, wear protective equipment and respect the pre-harvest interval."
+    },
+    "recommended_practices": {
+      "crop_rotation": "3 years with cereals or legumes.",
+      "spacing": "20-25 cm within raised beds.",
+      "irrigation": "Light frequent irrigation; stop during heavy rain.",
+      "resistant_varieties": ["Soft-rot-tolerant ginger varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Patches of plants collapse", "Rhizomes smell rotten at harvest", "You need a drainage and drench plan"]
+  },
+  {
+    "id": "cardamom_leaf_blight",
+    "class_name": "Cardamom___Leaf_blight",
+    "crop": "Cardamom",
+    "disease": "Leaf blight",
+    "pathogen": "Colletotrichum gloeosporioides (fungus)",
+    "scientific_name": "Colletotrichum gloeosporioides",
+    "type": "fungal",
+    "category": "Spice",
+    "severity": {"level": "high", "impact": "Heavy defoliation and reduced capsule yield in rainy seasons."},
+    "symptoms": ["Water-soaked spots turning brown", "Lesions with grey centres and dark borders", "Leaf drying and dieback"],
+    "causes": ["Fungal spores", "Continuous rain and humidity", "Dense clumps"],
+    "favourable_conditions": ["Prolonged monsoon rain", "Dense shade", "Poor airflow"],
+    "spread": "Rain splash and wind spread conidia from infected leaves and debris.",
+    "preventive_measures": ["Regulate shade", "Remove infected leaves", "Proper spacing", "Balanced nutrition"],
+    "organic_treatment": ["Copper-based sprays", "Sanitation pruning", "Neem oil as support"],
+    "chemical_treatment": {
+      "active_ingredients": ["carbendazim", "copper oxychloride", "mancozeb"],
+      "safety_note": "Follow the label, respect the pre-harvest interval and rotate actives."
+    },
+    "recommended_practices": {
+      "crop_rotation": "Not applicable to a perennial clump; remove old pseudostems.",
+      "spacing": "1.5-2 m between clumps with shade regulation.",
+      "irrigation": "Good drainage; avoid overhead watering.",
+      "resistant_varieties": ["Blight-tolerant cardamom varieties for your region"]
+    },
+    "consult_agricultural_officer_when": ["Lesions spread over most leaves", "Capsule yield falls", "You need a monsoon spray schedule"]
+  }
+]
